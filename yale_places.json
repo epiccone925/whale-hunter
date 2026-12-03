@@ -1,0 +1,924 @@
+{
+  "places": [
+    {
+      "address": "115 Prospect St",
+      "lat": 41.31449,
+      "lng": -72.92465,
+      "name": "Rosenkranz Hall",
+      "nicknames": [
+        "rosenkranz"
+      ]
+    },
+    {
+      "address": "435 College St",
+      "lat": 41.30987,
+      "lng": -72.92631,
+      "name": "Davies Auditorium",
+      "nicknames": [
+        "davies"
+      ]
+    },
+    {
+      "address": "100 Wall St",
+      "lat": 41.3106,
+      "lng": -72.926,
+      "name": "William L. Harkness Hall",
+      "nicknames": [
+        "wlh",
+        "harkness"
+      ]
+    },
+    {
+      "address": "63 High St",
+      "lat": 41.30862,
+      "lng": -72.92968,
+      "name": "Linsly-Chittenden Hall",
+      "nicknames": [
+        "lc",
+        "linsly-chittenden",
+        "linsly"
+      ]
+    },
+    {
+      "address": "121 Wall St",
+      "lat": 41.31163,
+      "lng": -72.92721,
+      "name": "Beinecke Rare Book & Manuscript Library",
+      "nicknames": [
+        "beinecke"
+      ]
+    },
+    {
+      "address": "120 High St",
+      "lat": 41.31115,
+      "lng": -72.92847,
+      "name": "Sterling Memorial Library",
+      "nicknames": [
+        "sterling",
+        "sml"
+      ]
+    },
+    {
+      "address": "120 High St",
+      "lat": 41.31115,
+      "lng": -72.92847,
+      "name": "Cross Campus",
+      "nicknames": [
+        "cross campus"
+      ]
+    },
+    {
+      "address": "320 York St",
+      "lat": 41.312092,
+      "lng": -72.929322,
+      "name": "Humanities Quadrangle",
+      "nicknames": [
+        "hq",
+        "humanities quadrangle"
+      ]
+    },
+    {
+      "address": "74 High St",
+      "lat": 41.30917,
+      "lng": -72.92969,
+      "name": "Branford College",
+      "nicknames": [
+        "branford"
+      ]
+    },
+    {
+      "address": "304 York St",
+      "lat": 41.31169,
+      "lng": -72.92953,
+      "name": "Morse College",
+      "nicknames": [
+        "morse"
+      ]
+    },
+    {
+      "address": "130 Prospect St",
+      "lat": 41.31507,
+      "lng": -72.92482,
+      "name": "Pauli Murray College",
+      "nicknames": [
+        "pauli murray",
+        "pauli",
+        "murray"
+      ]
+    },
+    {
+      "address": "241 Elm St",
+      "lat": 41.3107,
+      "lng": -72.92967,
+      "name": "Trumbull College",
+      "nicknames": [
+        "trumbull"
+      ]
+    },
+    {
+      "address": "242 Elm St",
+      "lat": 41.31047,
+      "lng": -72.92982,
+      "name": "Saybrook College",
+      "nicknames": [
+        "saybrook"
+      ]
+    },
+    {
+      "address": "1042 Chapel St",
+      "lat": 41.30736,
+      "lng": -72.92991,
+      "name": "Union League Cafe",
+      "nicknames": [
+        "union league"
+      ]
+    },
+    {
+      "address": "1111 Chapel St",
+      "lat": 41.30856,
+      "lng": -72.9312,
+      "name": "Yale University Art Gallery",
+      "nicknames": [
+        "art gallery",
+        "yuag"
+      ]
+    },
+    {
+      "address": "68 High St",
+      "lat": 41.3088,
+      "lng": -72.92995,
+      "name": "Jonathan Edwards College",
+      "nicknames": [
+        "jonathan edwards",
+        "je"
+      ]
+    },
+    {
+      "address": "1 Prospect St",
+      "lat": 41.311873,
+      "lng": -72.925281,
+      "name": "Sheffield-Sterling-Strathcona Hall",
+      "nicknames": [
+        "sss",
+        "sheffield-sterling-strathcona"
+      ]
+    },
+    {
+      "address": "500 College St",
+      "lat": 41.31143,
+      "lng": -72.9261,
+      "name": "Woolsey Hall",
+      "nicknames": [
+        "woolsey"
+      ]
+    },
+    {
+      "address": "180 York St",
+      "lat": 41.30865,
+      "lng": -72.9316,
+      "name": "Robert B. Haas Family Arts Library",
+      "nicknames": [
+        "haas",
+        "arts library"
+      ]
+    },
+    {
+      "address": "231 Elm St",
+      "lat": 41.31069,
+      "lng": -72.92961,
+      "name": "Pierson College",
+      "nicknames": [
+        "pierson"
+      ]
+    },
+    {
+      "address": "168 Grove St",
+      "lat": 41.3113,
+      "lng": -72.92489,
+      "name": "Commons Dining Hall",
+      "nicknames": [
+        "commons",
+        "schwarzman center",
+        "schwarzman",
+        "gryphon's",
+        "gryphons"
+      ]
+    },
+    {
+      "address": "505 College St",
+      "lat": 41.31136,
+      "lng": -72.92546,
+      "name": "Silliman College",
+      "nicknames": [
+        "silliman"
+      ]
+    },
+    {
+      "address": "344 College St",
+      "lat": 41.30844,
+      "lng": -72.92815,
+      "name": "Old Campus",
+      "nicknames": [
+        "old campus"
+      ]
+    },
+    {
+      "address": "335 Orange St",
+      "lat": 41.30977,
+      "lng": -72.92022,
+      "name": "Arwa Coffee",
+      "nicknames": [
+        "arwa",
+        "arwa coffee",
+        "arwa cafe",
+        "arwa yemeni coffee"
+      ]
+    },
+    {
+      "address": "219 Prospect St",
+      "lat": 41.31779,
+      "lng": -72.92369,
+      "name": "Kline Biology Tower",
+      "nicknames": [
+        "kline",
+        "kline tower",
+        "kline biology tower",
+        "kt"
+      ]
+    },
+    {
+      "address": "110 Wall St",
+      "lat": 41.31064,
+      "lng": -72.92731,
+      "name": "Bass Library",
+      "nicknames": [
+        "bass",
+        "bass library"
+      ]
+    },
+    {
+      "address": "345 Temple St",
+      "lat": 41.31038,
+      "lng": -72.92407,
+      "name": "Timothy Dwight College",
+      "nicknames": [
+        "timothy dwight",
+        "td"
+      ]
+    },
+    {
+      "address": "248 York St",
+      "lat": 41.3103,
+      "lng": -72.93061,
+      "name": "Davenport College",
+      "nicknames": [
+        "davenport",
+        "dport"
+      ]
+    },
+    {
+      "address": "205 Elm St",
+      "lat": 41.31023,
+      "lng": -72.92846,
+      "name": "Berkeley College",
+      "nicknames": [
+        "berkeley"
+      ]
+    },
+    {
+      "address": "90 Prospect St",
+      "lat": 41.31421,
+      "lng": -72.92509,
+      "name": "Franklin College",
+      "nicknames": [
+        "franklin"
+      ]
+    },
+    {
+      "address": "266 Elm St",
+      "lat": 41.31071,
+      "lng": -72.9304,
+      "name": "Ezra Stiles College",
+      "nicknames": [
+        "ezra stiles",
+        "stiles"
+      ]
+    },
+    {
+      "address": "189 Elm St",
+      "lat": 41.31002,
+      "lng": -72.92758,
+      "name": "Grace Hopper College",
+      "nicknames": [
+        "grace hopper",
+        "hopper"
+      ]
+    },
+    {
+      "address": "219 Prospect St",
+      "lat": 41.31734,
+      "lng": -72.92248,
+      "name": "Marx Library",
+      "nicknames": [
+        "marx",
+        "marx library"
+      ]
+    },
+    {
+      "address": "34 Hillhouse Ave",
+      "lat": 41.31427,
+      "lng": -72.92417,
+      "name": "Luce Hall",
+      "nicknames": [
+        "luce",
+        "luce hall"
+      ]
+    },
+    {
+      "address": "109 Grove St",
+      "lat": 41.31108,
+      "lng": -72.92336,
+      "name": "Rosenfeld Hall",
+      "nicknames": [
+        "rosenfeld",
+        "rosenfeld hall"
+      ]
+    },
+    {
+      "address": "15 Prospect St",
+      "lat": 41.31281429539456,
+      "lng": -72.92512527427235,
+      "name": "Becton Center",
+      "nicknames": [
+        "becton",
+        "becton center"
+      ]
+    },
+    {
+      "address": "10 Hillhouse Ave",
+      "lat": 41.3123,
+      "lng": -72.92455,
+      "name": "Malone Engineering Center",
+      "nicknames": [
+        "malone",
+        "malone center",
+        "malone engineering center"
+      ]
+    },
+    {
+      "address": "10 Hillhouse Ave",
+      "lat": 41.3123,
+      "lng": -72.92455,
+      "name": "Dunham Laboratory",
+      "nicknames": [
+        "dunham",
+        "dunham lab",
+        "dunham laboratory"
+      ]
+    },
+    {
+      "address": "9 Hillhouse Ave",
+      "lat": 41.31212,
+      "lng": -72.92358,
+      "name": "Mason Laboratory",
+      "nicknames": [
+        "mason",
+        "mason lab",
+        "mason laboratory"
+      ]
+    },
+    {
+      "address": "195 Prospect St",
+      "lat": 41.31679,
+      "lng": -72.92336,
+      "name": "Kroon Hall",
+      "nicknames": [
+        "kroon",
+        "kroon hall"
+      ]
+    },
+    {
+      "address": "70 Tower Pkwy",
+      "lat": 41.31375,
+      "lng": -72.93078,
+      "name": "Payne Whitney Gymnasium",
+      "nicknames": [
+        "payne whitney",
+        "pwg",
+        "payne whitney gym",
+        "payne whitney gymnasium"
+      ]
+    },
+    {
+      "address": "38 Edwards St",
+      "lat": 41.31618,
+      "lng": -72.91102,
+      "name": "Yale Farm",
+      "nicknames": [
+        "yale farm"
+      ]
+    },
+    {
+      "address": "211 Park St",
+      "lat": 41.30942,
+      "lng": -72.93299,
+      "name": "Afro-American Cultural Center",
+      "nicknames": [
+        "afro-american cultural center",
+        "aacc",
+        "afam"
+      ]
+    },
+    {
+      "address": "38 Hillhouse Ave",
+      "lat": 41.31457,
+      "lng": -72.92361,
+      "name": "Yale Admissions Office",
+      "nicknames": [
+        "admissions",
+        "admissions office",
+        "undergraduate admissions"
+      ]
+    },
+    {
+      "address": "170 Whitney Ave",
+      "lat": 41.31579,
+      "lng": -72.92175,
+      "name": "Peabody Museum",
+      "nicknames": [
+        "peabody",
+        "peabody museum"
+      ]
+    },
+    {
+      "address": "222 York St",
+      "lat": 41.3098,
+      "lng": -72.93142,
+      "name": "Yale School of Drama",
+      "nicknames": [
+        "school of drama",
+        "drama school"
+      ]
+    },
+    {
+      "address": "232 York St",
+      "lat": 41.3098979001327,
+      "lng": -72.9308976488445,
+      "name": "Yale Alumni Association",
+      "nicknames": [
+        "yale alumni association",
+        "alumni association",
+        "rose alumni house"
+      ]
+    },
+    {
+      "address": "300 York St",
+      "lat": 41.31157,
+      "lng": -72.92968,
+      "name": "Toad's Place",
+      "nicknames": [
+        "toad's",
+        "toads",
+        "toad's place"
+      ]
+    },
+    {
+      "address": "264 York St",
+      "lat": 41.31062,
+      "lng": -72.93035,
+      "name": "Grey Matter Books",
+      "nicknames": [
+        "grey matter",
+        "grey matter books"
+      ]
+    },
+    {
+      "address": "1050 Chapel St",
+      "lat": 41.30756,
+      "lng": -72.93005,
+      "name": "Merwin's Art Shop",
+      "nicknames": [
+        "merwin's",
+        "merwins",
+        "merwin's art shop"
+      ]
+    },
+    {
+      "address": "822 Bantam Rd, Litchfield",
+      "lat": 41.72476,
+      "lng": -73.23777,
+      "name": "Arethusa Farm Dairy",
+      "nicknames": [
+        "arethusa",
+        "arethusa dairy",
+        "arethusa farm",
+        "arethusa dairy farm",
+        "arethusa dairy market"
+      ]
+    },
+    {
+      "address": "1151 Chapel St",
+      "lat": 41.30911709083865,
+      "lng": -72.93248430827003,
+      "name": "The Graduate New Haven",
+      "nicknames": [
+        "the graduate",
+        "graduate hotel"
+      ]
+    },
+    {
+      "address": "55 Lock St",
+      "lat": 41.31624,
+      "lng": -72.928,
+      "name": "Yale Health",
+      "nicknames": [
+        "yale health",
+        "yale health center",
+        "yealth"
+      ]
+    },
+    {
+      "address": "17 Prospect St",
+      "lat": 41.31236,
+      "lng": -72.92489,
+      "name": "Tsai CITY",
+      "nicknames": [
+        "tsai city",
+        "tsai"
+      ]
+    },
+    {
+      "address": "127 Wall St",
+      "lat": 41.31162,
+      "lng": -72.92789,
+      "name": "Yale Law School",
+      "nicknames": [
+        "law school",
+        "yale law school",
+        "alexander walk"
+      ]
+    },
+    {
+      "address": "67 High St",
+      "lat": 41.30874,
+      "lng": -72.92962,
+      "name": "Dwight Hall",
+      "nicknames": [
+        "dwight",
+        "dwight hall"
+      ]
+    },
+    {
+      "address": "105 Wall St",
+      "lat": 41.31115,
+      "lng": -72.92677,
+      "name": "Woodbridge Hall",
+      "nicknames": [
+        "woodbridge",
+        "woodbridge hall"
+      ]
+    },
+    {
+      "address": "360 Prospect St",
+      "lat": 41.32172,
+      "lng": -72.92427,
+      "name": "Marsh Hall",
+      "nicknames": [
+        "marsh",
+        "marsh hall",
+        "marsh lecture hall"
+      ]
+    },
+    {
+      "address": "344 College St",
+      "lat": 41.30844,
+      "lng": -72.92815,
+      "name": "Yale Philosophy Department",
+      "nicknames": [
+        "philosophy",
+        "philosophy department"
+      ]
+    },
+    {
+      "address": "25 Temple St",
+      "lat": 41.30436,
+      "lng": -72.92842,
+      "name": "Havenly",
+      "nicknames": [
+        "havenly"
+      ]
+    },
+    {
+      "address": "225 Prospect St",
+      "lat": 41.31748,
+      "lng": -72.92275,
+      "name": "Sterling Chemistry Laboratory",
+      "nicknames": [
+        "sterling chemistry laboratory",
+        "scl",
+        "sterling chem lab"
+      ]
+    },
+    {
+      "address": "127 Wall St",
+      "lat": 41.31162,
+      "lng": -72.92789,
+      "name": "Lillian Goldman Law Library",
+      "nicknames": [
+        "lillian goldman law library",
+        "law library"
+      ]
+    },
+    {
+      "address": "Broadway & York St",
+      "lat": 41.31071,
+      "lng": -72.93004,
+      "name": "Broadway Island",
+      "nicknames": [
+        "broadway island"
+      ]
+    },
+    {
+      "address": "272 Elm St",
+      "lat": 41.31077,
+      "lng": -72.93084,
+      "name": "272 Elm St",
+      "nicknames": [
+        "272 elm"
+      ]
+    },
+    {
+      "address": "27 Hillhouse Ave",
+      "lat": 41.31373,
+      "lng": -72.92316,
+      "name": "27 Hillhouse Ave",
+      "nicknames": [
+        "27 hillhouse"
+      ]
+    },
+    {
+      "address": "344 College St",
+      "lat": 41.30844,
+      "lng": -72.92815,
+      "name": "Phelps Hall",
+      "nicknames": [
+        "phelps",
+        "phelps hall"
+      ]
+    },
+    {
+      "address": "344 College St",
+      "lat": 41.30844,
+      "lng": -72.92815,
+      "name": "Bingham Hall",
+      "nicknames": [
+        "bingham",
+        "bingham hall",
+        "bingham d",
+        "bingham entryway d",
+        "entryway d"
+      ]
+    },
+    {
+      "address": "344 College St",
+      "lat": 41.30844,
+      "lng": -72.92815,
+      "name": "McClellan Hall",
+      "nicknames": [
+        "mcclellan",
+        "mcclellan hall"
+      ]
+    },
+    {
+      "address": "73 Sachem St",
+      "lat": 41.317013781894865,
+      "lng": -72.92501797427202,
+      "name": "Ingalls Rink",
+      "nicknames": [
+        "ingalls",
+        "ingalls rink",
+        "ingalls ice rink"
+      ]
+    },
+    {
+      "address": "Fenway Park, Boston",
+      "lat": 42.34678,
+      "lng": -71.09865,
+      "name": "Fenway Park",
+      "nicknames": [
+        "fenway"
+      ]
+    },
+    {
+      "address": "60 Sachem St",
+      "lat": 41.315896,
+      "lng": -72.923744,
+      "name": "Watson Center",
+      "nicknames": [
+        "watson center",
+        "wts"
+      ]
+    },
+    {
+      "address": "51 Prospect St",
+      "lat": 41.31308,
+      "lng": -72.92509,
+      "name": "Arthur K. Watson Hall",
+      "nicknames": [
+        "akw",
+        "akw hall",
+        "arthur k watson hall",
+        "watson hall"
+      ]
+    },
+    {
+      "address": "Kline Biology Tower, 219 Prospect St",
+      "lat": 41.31735834544484,
+      "lng": -72.92225840282394,
+      "name": "Steep Cafe",
+      "nicknames": [
+        "steep",
+        "steep cafe",
+        "the steep"
+      ]
+    },
+    {
+      "address": "168 Grove St",
+      "lat": 41.31209551000827,
+      "lng": -72.92579830436419,
+      "name": "The Elm",
+      "nicknames": [
+        "elm",
+        "the elm"
+      ]
+    },
+    {
+      "address": "305 Crown St",
+      "lat": 41.30723759306629,
+      "lng": -72.93203568823286,
+      "name": "Middle Eastern and North African Cultural Community",
+      "nicknames": [
+        "menacc"
+      ]
+    },
+    {
+      "address": "Schwarzman Center, 168 Grove St",
+      "lat": 41.31209551000827,
+      "lng": -72.92579830436419,
+      "name": "The Underground",
+      "nicknames": [
+        "underground",
+        "the underground"
+      ]
+    },
+    {
+      "address": "35 Broadway",
+      "lat": 41.311673146274494,
+      "lng": -72.93018402226731,
+      "name": "ER&M Building",
+      "nicknames": [
+        "er&m",
+        "er&m building"
+      ]
+    },
+    {
+      "address": "120 High St",
+      "lat": 41.31115,
+      "lng": -72.92847,
+      "name": "Starr Reading Room",
+      "nicknames": [
+        "starr",
+        "starr reading room"
+      ]
+    },
+    {
+      "address": "Silliman College, 505 College St",
+      "lat": 41.31140936977673,
+      "lng": -72.92537202618158,
+      "name": "Good Life Center",
+      "nicknames": [
+        "good life center",
+        "glc"
+      ]
+    },
+    {
+      "address": "15 Broadway",
+      "lat": 41.31128064988772,
+      "lng": -72.93027569125479,
+      "name": "Good Nature Market",
+      "nicknames": [
+        "good nature market",
+        "good nature",
+        "gheav"
+      ]
+    },
+    {
+      "address": "41 Broadway",
+      "lat": 41.311789718883446,
+      "lng": -72.93017555504476,
+      "name": "Off-Broadway Theater",
+      "nicknames": [
+        "off-broadway theater",
+        "off broadway theater",
+        "obt"
+      ]
+    },
+    {
+      "address": "Lower Level, Bingham Hall, 300 College St",
+      "lat": 41.30775819313309,
+      "lng": -72.92872744543713,
+      "name": "Chaplain's Office",
+      "nicknames": [
+        "chaplain's office",
+        "chaplains office"
+      ]
+    },
+    {
+      "address": "Hillhouse Ave",
+      "lat": 41.312734272018666,
+      "lng": -72.92377400132438,
+      "name": "Bridge on Hillhouse Ave",
+      "nicknames": [
+        "bridge on hillhouse",
+        "hillhouse bridge"
+      ]
+    },
+    {
+      "address": "155 Temple St",
+      "lat": 41.30621849575729,
+      "lng": -72.92753979682224,
+      "name": "Omni New Haven Hotel",
+      "nicknames": [
+        "omni",
+        "omni hotel",
+        "omni new haven"
+      ]
+    },
+    {
+      "address": "Sterling Memorial Library, 120 High St",
+      "lat": 41.31115,
+      "lng": -72.92847,
+      "name": "Linonia and Brothers Room",
+      "nicknames": [
+        "l&b",
+        "linonia and brothers",
+        "linonia and brothers room"
+      ]
+    },
+    {
+      "address": "400 College St",
+      "lat": 41.30932,
+      "lng": -72.92762,
+      "name": "Battell Chapel",
+      "nicknames": [
+        "battell chapel",
+        "battell"
+      ]
+    },
+    {
+      "name": "Arethusa Farm Dairy — New Haven",
+      "address": "1020 Chapel St",
+      "lat": 41.3073,
+      "lng": -72.92945,
+      "nicknames": [
+        "arethusa new haven",
+        "arethusa chapel",
+        "arethusa chapel st"
+      ]
+    },
+    {
+      "name": "Yale International Security Studies",
+      "address": "46 Hillhouse Ave",
+      "lat": 41.31507456001447,
+      "lng": -72.92356494682977,
+      "nicknames": [
+        "iss",
+        "international security studies",
+        "yale iss"
+      ]
+    },
+    {
+      "name": "Grove Street Cemetery",
+      "address": "227 Grove St",
+      "lat": 41.3133505,
+      "lng": -72.9268412,
+      "nicknames": [
+        "grove street cemetery",
+        "grove cemetery",
+        "the cemetery"
+      ]
+    },
+    {
+      "name": "Yale Bookstore",
+      "address": "77 Broadway",
+      "lat": 41.3122316,
+      "lng": -72.9312201,
+      "nicknames": [
+        "yale bookstore",
+        "bookstore",
+        "barnes & noble",
+        "barnes and noble"
+      ]
+    }
+  ]
+}

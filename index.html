@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whale Hunter — Yale Whale Map</title>
+<!--
+  WHALE HUNTER — local map page
+  ---------------------------------------------------------------
+  This is a single self-contained HTML file. Open it through the
+  local server (python3 -m http.server, then http://localhost:8000)
+  so it can load whales.json — browsers block fetch() from file://.
+
+  HOW IT WORKS
+  - Leaflet (a free, open-source mapping library) draws the map
+    using Esri World Street Map tiles (free, no key needed). Both are loaded from a CDN, so you
+    need internet, but nothing to install.
+  - The data lives in whales.json (one object per whale: name, date,
+    status, coordinates, and a link to the post). This page fetches
+    it and drops one marker per whale. Blue = found.
+  - There is no "live" marker on purpose: a whale is either found
+    (on the map) or not found yet (no location to plot), so a red
+    live icon would never be correct.
+  - The list is sorted newest first by Instagram post date. Click a
+    whale's name to fly the map to it and open its popup. The search
+    box filters the list by name.
+-->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  body { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+         margin: 0 auto; max-width: 860px; padding: 20px; color: #222; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .sub { color: #666; margin-top: 0; }
+  #map { height: 520px; border-radius: 12px; border: 1px solid #ccc; }
+  .legend { margin: 12px 0; font-size: 14px; color: #444; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 5px; }
+  .blue { background: #2b7de9; }
+  #search { width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 16px;
+            border: 1px solid #ccc; border-radius: 8px; margin: 4px 0 2px; }
+  #search:focus { outline: none; border-color: #2b7de9; }
+  .count { color: #666; font-size: 13px; margin: 6px 0 0; }
+  ul { list-style: none; padding: 0; }
+  li { padding: 10px 0; border-bottom: 1px solid #eee; }
+  li b { font-size: 16px; }
+  .whale-name { background: none; border: none; padding: 0; font: inherit; font-weight: bold;
+                font-size: 16px; color: #2b7de9; cursor: pointer; text-align: left; }
+  .whale-name:hover { text-decoration: underline; }
+  .tag { font-size: 12px; padding: 2px 8px; border-radius: 999px; color: #fff; }
+  .found { background: #2b7de9; }
+  .meta { color: #666; font-size: 13px; }
+  .empty { color: #666; }
+  .whale-marker-icon { background: none; border: none; }
+  .whale-marker { width: 26px; height: 26px; border-radius: 50%; background: #2b7de9;
+    color: #fff; font-size: 11px; font-weight: bold; line-height: 26px; text-align: center;
+    border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.4); }
+  .whale-marker.no-num { width: 14px; height: 14px; margin: 6px; }
+  .pager { margin: 14px 0 4px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .pager button { padding: 6px 10px; font-size: 14px; border: 1px solid #ccc; border-radius: 6px;
+    background: #fff; color: #2b7de9; cursor: pointer; }
+  .pager button:hover:not(:disabled) { border-color: #2b7de9; }
+  .pager button.active { background: #2b7de9; color: #fff; border-color: #2b7de9; }
+  .pager button:disabled { color: #aaa; cursor: default; }
+  a { color: #2b7de9; }
+</style>
+</head>
+<body>
+
+<h1>🐳 Whale Hunter</h1>
+<p class="sub">Where the Whales of Yale have been found.</p>
+
+<div id="map"></div>
+<p class="legend">
+  <span class="dot blue"></span>Found — the number on a marker is the whale's number; a plain dot means no known number.
+</p>
+
+<h2>All whales</h2>
+<input type="text" id="search" placeholder="Search whales by name…" autocomplete="off">
+<p class="count" id="count"></p>
+<ul id="list"></ul>
+<div class="pager" id="pager"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+// ------------------------------------------------------------------
+// THE DATA — loaded from whales.json (same folder). Each whale is one
+// object: name, date, status, found_at, lat, lng, post_url, caption.
+// Entries without coordinates are skipped — a whale with no known
+// spot has nothing to plot.
+// ------------------------------------------------------------------
+fetch("whales.json")
+  .then(r => r.json())
+  .then(data => {
+    const WHALES = data.whales
+      .filter(w => w.lat != null && w.lng != null)
+      .map((w, i) => ({
+        idx: i, // position in the markers array, for click-to-focus
+        name: w.name, number: w.number, date: w.date, status: w.status,
+        place: w.found_at, lat: w.lat, lng: w.lng,
+        url: w.post_url, note: w.caption,
+      }));
+    drawWhales(WHALES);
+  })
+  .catch(() => {
+    document.getElementById("list").innerHTML =
+      '<li class="empty">Couldn\'t load whales.json — make sure you opened the page through the local server (http://localhost:8000), not by double-clicking the file.</li>';
+  });
+
+// ------------------------------------------------------------------
+// THE MAP — centered on Yale's central campus. Fenway (Boston) is
+// outside this view on purpose: zoom out to see it, or find it in
+// the list below. fitBounds would shrink the whole campus to a dot.
+// ------------------------------------------------------------------
+const map = L.map("map").setView([41.3115, -72.9285], 16);
+L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+  maxZoom: 19,
+  attribution: 'Tiles &copy; Esri &mdash; Source: Esri, HERE, Garmin, OpenStreetMap contributors, and the GIS user community',
+}).addTo(map);
+
+function drawWhales(WHALES) {
+
+// One marker per whale. All blue — every whale on this map was found.
+// The marker shows the whale's number when it is known (a plain dot
+// when it isn't — 98 of the 259 have no readable number). Whales at
+// the exact same spot still stack on top of each other, so a crowded
+// spot may hide some numbers; the list below always shows them all.
+const markers = [];
+for (const w of WHALES) {
+  const icon = L.divIcon({
+    className: "whale-marker-icon",
+    html: w.number != null
+      ? `<div class="whale-marker">${w.number}</div>`
+      : `<div class="whale-marker no-num"></div>`,
+    iconSize: [28, 28],
+    iconAnchor: [14, 14],
+  });
+  const marker = L.marker([w.lat, w.lng], { icon }).addTo(map);
+  const lines = [`<b>${w.name}${w.number != null ? " #" + w.number : ""}</b> — ${w.date}`,
+    `Found: ${w.place}`];
+  if (w.note) lines.push(w.note);
+  if (w.url) lines.push(`<a href="${w.url}" target="_blank">Instagram post</a>`);
+  marker.bindPopup(lines.join("<br>"));
+  markers.push(marker);
+}
+
+// ------------------------------------------------------------------
+// THE LIST — same data, rendered as text under the map, newest first
+// by Instagram post date, 20 whales per page. Click a whale's name
+// to fly the map to it and open its popup; the search box filters
+// the list by name (and jumps back to page 1).
+// ------------------------------------------------------------------
+const PAGE_SIZE = 20;
+let currentPage = 1;
+const sorted = [...WHALES].sort((a, b) => b.date.localeCompare(a.date));
+const list = document.getElementById("list");
+const count = document.getElementById("count");
+const search = document.getElementById("search");
+const pager = document.getElementById("pager");
+
+function renderPager(total, totalPages) {
+  pager.innerHTML = "";
+  if (total <= PAGE_SIZE) return;
+  const prev = document.createElement("button");
+  prev.textContent = "← Prev";
+  prev.disabled = currentPage === 1;
+  prev.addEventListener("click", () => { currentPage--; renderList(search.value); });
+  pager.appendChild(prev);
+  for (let p = 1; p <= totalPages; p++) {
+    const b = document.createElement("button");
+    b.textContent = p;
+    if (p === currentPage) b.className = "active";
+    b.addEventListener("click", () => { currentPage = p; renderList(search.value); });
+    pager.appendChild(b);
+  }
+  const next = document.createElement("button");
+  next.textContent = "Next →";
+  next.disabled = currentPage === totalPages;
+  next.addEventListener("click", () => { currentPage++; renderList(search.value); });
+  pager.appendChild(next);
+}
+
+function renderList(query) {
+  const q = query.trim().toLowerCase();
+  const shown = q ? sorted.filter(w => w.name.toLowerCase().includes(q)) : sorted;
+  const totalPages = Math.max(1, Math.ceil(shown.length / PAGE_SIZE));
+  if (currentPage > totalPages) currentPage = totalPages;
+  const start = (currentPage - 1) * PAGE_SIZE;
+  const pageItems = shown.slice(start, start + PAGE_SIZE);
+  list.innerHTML = "";
+  count.textContent = shown.length === 0
+    ? `Showing 0 of ${sorted.length} whales`
+    : `Showing ${start + 1}–${start + pageItems.length} of ${shown.length} whales`;
+  if (shown.length === 0) {
+    const li = document.createElement("li");
+    li.className = "empty";
+    li.textContent = `No whales match "${query.trim()}".`;
+    list.appendChild(li);
+    renderPager(0, 1);
+    return;
+  }
+  for (const w of pageItems) {
+    const li = document.createElement("li");
+    const nameBtn = document.createElement("button");
+    nameBtn.type = "button";
+    nameBtn.className = "whale-name";
+    nameBtn.textContent = w.number != null ? `${w.name} #${w.number}` : w.name;
+    nameBtn.title = "Show on map";
+    nameBtn.addEventListener("click", () => {
+      document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
+      map.setView([w.lat, w.lng], 17, { animate: true });
+      markers[w.idx].openPopup();
+    });
+    const tag = document.createElement("span");
+    tag.className = "tag found";
+    tag.textContent = "FOUND";
+    const meta = document.createElement("span");
+    meta.className = "meta";
+    meta.textContent = `${w.date} — ${w.place}`;
+    li.append(nameBtn, " ", tag, document.createElement("br"), meta);
+    if (w.url) {
+      const link = document.createElement("a");
+      link.href = w.url;
+      link.target = "_blank";
+      link.textContent = "Instagram post";
+      li.append(document.createElement("br"), link);
+    }
+    list.appendChild(li);
+  }
+  renderPager(shown.length, totalPages);
+}
+
+search.addEventListener("input", () => { currentPage = 1; renderList(search.value); });
+renderList("");
+}
+</script>
+</body>
+</html>
