@@ -28,52 +28,63 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
   body { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-         margin: 0 auto; max-width: 860px; padding: 20px; color: #222; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .sub { color: #666; margin-top: 0; }
-  #map { height: 520px; border-radius: 12px; border: 1px solid #ccc; }
+         margin: 0 auto; max-width: 860px; padding: 0 20px 24px; color: #222; background: #fff; }
+  .masthead { background: #00356B; color: #fff; text-align: center;
+    padding: 36px 20px 28px; margin: 0 calc(50% - 50vw) 24px; }
+  .masthead h1 { font-family: Georgia, "Times New Roman", serif; font-size: 40px;
+    font-weight: normal; letter-spacing: 0.5px; margin: 0; color: #fff; }
+  .masthead-sub { color: #BFD0E2; margin: 8px 0 0; font-size: 16px; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: normal;
+    color: #00356B; border-bottom: 2px solid #00356B; padding-bottom: 6px; margin-top: 28px; }
+  .sub { color: #5A6B7C; margin-top: 0; }
+  #map { height: 520px; border-radius: 4px; border: 1px solid #00356B; }
   .legend { margin: 12px 0; font-size: 14px; color: #444; }
   .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 5px; }
-  .blue { background: #2b7de9; }
+  .blue { background: #00356B; }
   #search { width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 16px;
-            border: 1px solid #ccc; border-radius: 8px; margin: 4px 0 2px; }
-  #search:focus { outline: none; border-color: #2b7de9; }
-  .count { color: #666; font-size: 13px; margin: 6px 0 0; }
+            border: 1px solid #B9C6D3; border-radius: 4px; margin: 4px 0 2px; }
+  #search:focus { outline: none; border-color: #00356B; }
+  .count { color: #5A6B7C; font-size: 13px; margin: 6px 0 0; }
   ul { list-style: none; padding: 0; }
-  li { padding: 10px 0; border-bottom: 1px solid #eee; }
+  li { padding: 10px 0; border-bottom: 1px solid #DCE3EA; }
   li b { font-size: 16px; }
-  .whale-name { background: none; border: none; padding: 0; font: inherit; font-weight: bold;
-                font-size: 16px; color: #2b7de9; cursor: pointer; text-align: left; }
+  .whale-name { background: none; border: none; padding: 0; font: inherit; font-family: Georgia, "Times New Roman", serif; font-weight: bold;
+                font-size: 17px; color: #00356B; cursor: pointer; text-align: left; }
   .whale-name:hover { text-decoration: underline; }
-  .tag { font-size: 12px; padding: 2px 8px; border-radius: 999px; color: #fff; }
-  .found { background: #2b7de9; }
-  .meta { color: #666; font-size: 13px; }
-  .empty { color: #666; }
-  #identify-btn { margin-top: 8px; padding: 10px 16px; font-size: 15px; border: none; border-radius: 8px;
-    background: #2b7de9; color: #fff; cursor: pointer; }
-  #identify-btn:disabled { background: #9bbde8; cursor: default; }
+  .tag { font-size: 11px; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 999px; color: #fff; }
+  .found { background: #00356B; }
+  .meta { color: #5A6B7C; font-size: 13px; }
+  .empty { color: #5A6B7C; }
+  #identify-btn { margin-top: 8px; padding: 10px 18px; font-size: 15px; border: none; border-radius: 4px;
+    background: #00356B; color: #fff; cursor: pointer; font-family: Georgia, "Times New Roman", serif; }
+  #identify-btn:disabled { background: #7A9BB8; cursor: default; }
   #photo-caption { width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 16px;
-    border: 1px solid #ccc; border-radius: 8px; margin: 8px 0 0; }
+    border: 1px solid #B9C6D3; border-radius: 4px; margin: 8px 0 0; }
+  #photo-caption:focus { outline: none; border-color: #00356B; }
   #identify-result { margin-top: 10px; }
-  .result-box { border: 1px solid #ccc; border-radius: 8px; padding: 12px; background: #f8fbff; }
+  .result-box { border: 1px solid #B9C6D3; border-left: 3px solid #00356B; border-radius: 4px; padding: 12px; background: #F4F7FA; }
+  .result-box b { font-family: Georgia, "Times New Roman", serif; font-size: 17px; color: #00356B; }
   .whale-marker-icon { background: none; border: none; }
-  .whale-marker { width: 26px; height: 26px; border-radius: 50%; background: #2b7de9;
+  .whale-marker { width: 26px; height: 26px; border-radius: 50%; background: #00356B;
     color: #fff; font-size: 11px; font-weight: bold; line-height: 26px; text-align: center;
     border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.4); }
   .whale-marker.no-num { width: 14px; height: 14px; margin: 6px; }
   .pager { margin: 14px 0 4px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-  .pager button { padding: 6px 10px; font-size: 14px; border: 1px solid #ccc; border-radius: 6px;
-    background: #fff; color: #2b7de9; cursor: pointer; }
-  .pager button:hover:not(:disabled) { border-color: #2b7de9; }
-  .pager button.active { background: #2b7de9; color: #fff; border-color: #2b7de9; }
+  .pager button { padding: 6px 10px; font-size: 14px; border: 1px solid #B9C6D3; border-radius: 4px;
+    background: #fff; color: #00356B; cursor: pointer; }
+  .pager button:hover:not(:disabled) { border-color: #00356B; }
+  .pager button.active { background: #00356B; color: #fff; border-color: #00356B; }
   .pager button:disabled { color: #aaa; cursor: default; }
-  a { color: #2b7de9; }
+  a { color: #00356B; }
+  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #DCE3EA; text-align: center; color: #5A6B7C; font-size: 13px; }
 </style>
 </head>
 <body>
 
-<h1>🐳 Whale Hunter</h1>
-<p class="sub">Where the Whales of Yale have been found.</p>
+<header class="masthead">
+  <h1>Whales at Yale</h1>
+  <p class="masthead-sub">Where the hidden whales have been found.</p>
+</header>
 
 <div id="map"></div>
 <p class="legend">
@@ -94,6 +105,10 @@
 <p class="count" id="count"></p>
 <ul id="list"></ul>
 <div class="pager" id="pager"></div>
+
+<footer>
+  <p>Built by a Yale student &middot; Whale photos and locations from <a href="https://www.instagram.com/whalesofyale/" target="_blank">@whalesofyale</a></p>
+</footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
@@ -310,11 +325,14 @@ identifyBtn.addEventListener("click", async () => {
   }
   identifyBtn.disabled = true;
   identifyStatus.textContent = "Thinking…";
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 55000);
   try {
     const res = await fetch(MATCH_API_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ image: clueDataUrl, caption: photoCaption.value.trim() || undefined }),
+      signal: controller.signal,
     });
     const data = await res.json();
     if (!data.ok) throw new Error(data.error || "The matcher failed.");
@@ -361,8 +379,11 @@ identifyBtn.addEventListener("click", async () => {
     identifyResult.appendChild(box);
     identifyStatus.textContent = data.confident === false ? "The matcher wasn't confident — treat this as a lead, not a lock." : "";
   } catch (e) {
-    identifyStatus.textContent = `Something went wrong: ${e.message}`;
+    identifyStatus.textContent = e.name === "AbortError"
+      ? "That took too long — the model is probably busy. Try again in a bit."
+      : `Something went wrong: ${e.message}`;
   } finally {
+    clearTimeout(timeoutId);
     identifyBtn.disabled = false;
   }
 });
