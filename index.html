@@ -49,6 +49,13 @@
   .found { background: #2b7de9; }
   .meta { color: #666; font-size: 13px; }
   .empty { color: #666; }
+  #identify-btn { margin-top: 8px; padding: 10px 16px; font-size: 15px; border: none; border-radius: 8px;
+    background: #2b7de9; color: #fff; cursor: pointer; }
+  #identify-btn:disabled { background: #9bbde8; cursor: default; }
+  #photo-caption { width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 16px;
+    border: 1px solid #ccc; border-radius: 8px; margin: 8px 0 0; }
+  #identify-result { margin-top: 10px; }
+  .result-box { border: 1px solid #ccc; border-radius: 8px; padding: 12px; background: #f8fbff; }
   .whale-marker-icon { background: none; border: none; }
   .whale-marker { width: 26px; height: 26px; border-radius: 50%; background: #2b7de9;
     color: #fff; font-size: 11px; font-weight: bold; line-height: 26px; text-align: center;
@@ -72,6 +79,15 @@
 <p class="legend">
   <span class="dot blue"></span>Found — the number on a marker is the whale's number; a plain dot means no known number.
 </p>
+
+<h2>Identify a whale photo</h2>
+<p class="sub">Found a whale? Upload its photo and the matcher will guess where it is.</p>
+<input type="file" id="photo-input" accept="image/*">
+<img id="photo-preview" alt="" style="display:none; max-width:100%; border-radius:8px; margin-top:8px;">
+<input type="text" id="photo-caption" placeholder="Caption (optional) — any hint from the post" autocomplete="off">
+<button id="identify-btn" type="button">Identify this spot</button>
+<p id="identify-status" class="meta"></p>
+<div id="identify-result"></div>
 
 <h2>All whales</h2>
 <input type="text" id="search" placeholder="Search whales by name…" autocomplete="off">
@@ -231,6 +247,125 @@ function renderList(query) {
 search.addEventListener("input", () => { currentPage = 1; renderList(search.value); });
 renderList("");
 }
+
+// ------------------------------------------------------------------
+// IDENTIFY A PHOTO — upload a clue photo and ask the cloud matcher
+// (api/match.js, hosted separately) where it was taken. The photo is
+// downsized in the browser first so the upload stays small. The matcher
+// is not part of this page: paste its deployed URL below after you
+// deploy the function; until then the button explains it isn't live.
+// ------------------------------------------------------------------
+const MATCH_API_URL = ""; // <-- paste the deployed function URL here, e.g. "https://whale-hunter-matcher.vercel.app/api/match"
+
+const photoInput = document.getElementById("photo-input");
+const photoPreview = document.getElementById("photo-preview");
+const photoCaption = document.getElementById("photo-caption");
+const identifyBtn = document.getElementById("identify-btn");
+const identifyStatus = document.getElementById("identify-status");
+const identifyResult = document.getElementById("identify-result");
+let clueDataUrl = null;
+
+function downscaleImage(file) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      const scale = Math.min(1, 1024 / Math.max(img.width, img.height));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(img.width * scale);
+      canvas.height = Math.round(img.height * scale);
+      canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(img.src);
+      resolve(canvas.toDataURL("image/jpeg", 0.85));
+    };
+    img.onerror = () => reject(new Error("That photo format did not load — try a JPG or PNG."));
+    img.src = URL.createObjectURL(file);
+  });
+}
+
+photoInput.addEventListener("change", async () => {
+  const file = photoInput.files && photoInput.files[0];
+  identifyResult.innerHTML = "";
+  if (!file) { clueDataUrl = null; photoPreview.style.display = "none"; return; }
+  try {
+    clueDataUrl = await downscaleImage(file);
+    photoPreview.src = clueDataUrl;
+    photoPreview.style.display = "block";
+    identifyStatus.textContent = "";
+  } catch (e) {
+    clueDataUrl = null;
+    photoPreview.style.display = "none";
+    identifyStatus.textContent = e.message;
+  }
+});
+
+identifyBtn.addEventListener("click", async () => {
+  identifyResult.innerHTML = "";
+  if (!MATCH_API_URL) {
+    identifyStatus.textContent = "The photo matcher isn't connected yet — deploy the function, then paste its URL into MATCH_API_URL in this file.";
+    return;
+  }
+  if (!clueDataUrl) {
+    identifyStatus.textContent = "Pick a photo first.";
+    return;
+  }
+  identifyBtn.disabled = true;
+  identifyStatus.textContent = "Thinking…";
+  try {
+    const res = await fetch(MATCH_API_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ image: clueDataUrl, caption: photoCaption.value.trim() || undefined }),
+    });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.error || "The matcher failed.");
+    const box = document.createElement("div");
+    box.className = "result-box";
+    const title = document.createElement("b");
+    title.textContent = data.stage === "matched"
+      ? `Looks like ${data.place}`
+      : data.stage === "brain-only" || data.stage === "unconfirmed"
+      ? `Best guess: ${data.place}`
+      : "Couldn't place this one";
+    box.appendChild(title);
+    if (data.address) {
+      box.appendChild(document.createElement("br"));
+      box.appendChild(document.createTextNode(data.address));
+    }
+    if (data.why) {
+      box.appendChild(document.createElement("br"));
+      const why = document.createElement("span");
+      why.className = "meta";
+      why.textContent = data.why;
+      box.appendChild(why);
+    }
+    if (data.message) {
+      box.appendChild(document.createElement("br"));
+      const msg = document.createElement("span");
+      msg.className = "meta";
+      msg.textContent = data.message;
+      box.appendChild(msg);
+    }
+    if (data.lat != null && data.lng != null) {
+      box.appendChild(document.createElement("br"));
+      const showBtn = document.createElement("button");
+      showBtn.type = "button";
+      showBtn.className = "whale-name";
+      showBtn.textContent = "Show on map";
+      showBtn.addEventListener("click", () => {
+        document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
+        map.setView([data.lat, data.lng], 17, { animate: true });
+        map.openPopup(`<b>${data.place}</b><br>${data.address || ""}`, [data.lat, data.lng]);
+      });
+      box.appendChild(showBtn);
+    }
+    identifyResult.appendChild(box);
+    identifyStatus.textContent = data.confident === false ? "The matcher wasn't confident — treat this as a lead, not a lock." : "";
+  } catch (e) {
+    identifyStatus.textContent = `Something went wrong: ${e.message}`;
+  } finally {
+    identifyBtn.disabled = false;
+  }
+});
 </script>
 </body>
 </html>

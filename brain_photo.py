@@ -33,6 +33,7 @@ Usage:
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 from google import genai
@@ -71,6 +72,69 @@ photo, the thing the camera is pointing at — NOT where the photographer was
 standing. If you cannot tell from the photo, say so."""
 
 
+def generate_with_retry(client, model, contents, config, tries=4):
+    """Call the model, retrying when it says it is busy (503).
+
+    Google's free tier sometimes answers 503 UNAVAILABLE ("high demand,
+    try again later"). That is temporary and says nothing about your key
+    or your code, so the fix is just to wait a bit and ask again. The
+    waits grow — 5s, then 15s, then 30s — so a short spike clears
+    quickly and a long one does not hammer the server. Anything that is
+    NOT a 503 (a bad key, a bad request) is raised straight away, since
+    retrying cannot fix it.
+    """
+    waits = [5, 15, 30]
+    last_error = None
+    for attempt in range(tries):
+        try:
+            return client.models.generate_content(
+                model=model, contents=contents, config=config
+            )
+        except Exception as e:
+            last_error = e
+            is_busy = getattr(e, "code", None) == 503 or "503" in str(e)
+            if not is_busy or attempt == tries - 1:
+                raise
+            wait = waits[min(attempt, len(waits) - 1)]
+            print(f"  Model is busy (503) — waiting {wait}s, try {attempt + 2}/{tries}...")
+            time.sleep(wait)
+    raise last_error
+
+
+def identify_place(client, image_path, caption="(no caption given)"):
+    """Ask Gemini to name the place in one photo.
+
+    Returns (place_name, confident, why). The model only NAMES the
+    place — the caller still matches that name against yale_places.json
+    to get coordinates, so the AI never invents a location.
+    This is also stage 1 of match_photo.py: name the place first, then
+    only compare against that place's reference photos.
+    """
+    mime = MIME_TYPES.get(image_path.suffix.lower())
+    response = generate_with_retry(
+        client,
+        MODEL,
+        [
+            PROMPT.format(caption=caption),
+            types.Part.from_bytes(data=image_path.read_bytes(), mime_type=mime),
+        ],
+        types.GenerateContentConfig(
+            response_mime_type="application/json",
+            response_schema={
+                "type": "object",
+                "properties": {
+                    "place": {"type": "string"},
+                    "confident": {"type": "boolean"},
+                    "why": {"type": "string"},
+                },
+                "required": ["place", "confident", "why"],
+            },
+        ),
+    )
+    result = json.loads(response.text)
+    return result.get("place", ""), result.get("confident", False), result.get("why", "")
+
+
 def main():
     if len(sys.argv) < 2:
         print("Usage: python3 brain_photo.py clue.jpg \"optional caption\"")
@@ -97,32 +161,7 @@ def main():
         return
 
     client = genai.Client(api_key=api_key)
-    image_bytes = image_path.read_bytes()
-
-    response = client.models.generate_content(
-        model=MODEL,
-        contents=[
-            PROMPT.format(caption=caption),
-            types.Part.from_bytes(data=image_bytes, mime_type=mime),
-        ],
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema={
-                "type": "object",
-                "properties": {
-                    "place": {"type": "string"},
-                    "confident": {"type": "boolean"},
-                    "why": {"type": "string"},
-                },
-                "required": ["place", "confident", "why"],
-            },
-        ),
-    )
-
-    result = json.loads(response.text)
-    place_name = result.get("place", "")
-    confident = result.get("confident", False)
-    why = result.get("why", "")
+    place_name, confident, why = identify_place(client, image_path, caption)
 
     print(f"Model says: {place_name}")
     print(f"Confident: {'yes' if confident else 'NO — treat this as a rough lead'}")
