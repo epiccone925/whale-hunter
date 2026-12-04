@@ -23,7 +23,7 @@
     live icon would never be correct.
   - The list is sorted newest first by Instagram post date. Click a
     whale's name to fly the map to it and open its popup. The search
-    box filters the list by name.
+    box filters the list by name, place, or number.
 -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
@@ -69,6 +69,8 @@
     color: #fff; font-size: 11px; font-weight: bold; line-height: 26px; text-align: center;
     border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.4); }
   .whale-marker.no-num { width: 14px; height: 14px; margin: 6px; }
+  .whale-marker.group { width: 30px; height: 30px; line-height: 30px; font-size: 13px;
+    box-shadow: 0 0 0 2px #fff, 0 1px 4px rgba(0,0,0,0.4); }
   .pager { margin: 14px 0 4px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
   .pager button { padding: 6px 10px; font-size: 14px; border: 1px solid #B9C6D3; border-radius: 4px;
     background: #fff; color: #00356B; cursor: pointer; }
@@ -88,7 +90,7 @@
 
 <div id="map"></div>
 <p class="legend">
-  <span class="dot blue"></span>Found — the number on a marker is the whale's number; a plain dot means no known number.
+  <span class="dot blue"></span>Found — the number on a marker is the whale's number; a plain dot means no known number. A larger marker with a count means several whales share that spot — click it to see them all.
 </p>
 
 <h2>Identify a whale photo</h2>
@@ -101,7 +103,7 @@
 <div id="identify-result"></div>
 
 <h2>All whales</h2>
-<input type="text" id="search" placeholder="Search whales by name…" autocomplete="off">
+<input type="text" id="search" placeholder="Search whales by name or place…" autocomplete="off">
 <p class="count" id="count"></p>
 <ul id="list"></ul>
 <div class="pager" id="pager"></div>
@@ -123,8 +125,7 @@ fetch("whales.json")
   .then(data => {
     const WHALES = data.whales
       .filter(w => w.lat != null && w.lng != null)
-      .map((w, i) => ({
-        idx: i, // position in the markers array, for click-to-focus
+      .map(w => ({
         name: w.name, number: w.number, date: w.date, status: w.status,
         place: w.found_at, lat: w.lat, lng: w.lng,
         url: w.post_url, note: w.caption,
@@ -149,35 +150,54 @@ L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_M
 
 function drawWhales(WHALES) {
 
-// One marker per whale. All blue — every whale on this map was found.
-// The marker shows the whale's number when it is known (a plain dot
-// when it isn't — 98 of the 259 have no readable number). Whales at
-// the exact same spot still stack on top of each other, so a crowded
-// spot may hide some numbers; the list below always shows them all.
-const markers = [];
+// One marker per spot. All blue — every whale on this map was found.
+// A lone whale's marker shows its number when it is known (a plain
+// dot when it isn't — 98 of the 259 have no readable number). When
+// several whales share the exact same spot (Bass Library has 10 on
+// one pin, Cross Campus 23), the marker shows how many are there and
+// its popup lists them all, newest first.
+const bySpot = new Map();
 for (const w of WHALES) {
+  const key = w.lat + "," + w.lng;
+  if (!bySpot.has(key)) bySpot.set(key, []);
+  bySpot.get(key).push(w);
+}
+for (const group of bySpot.values()) {
+  const first = group[0];
+  const n = group.length;
   const icon = L.divIcon({
     className: "whale-marker-icon",
-    html: w.number != null
-      ? `<div class="whale-marker">${w.number}</div>`
-      : `<div class="whale-marker no-num"></div>`,
-    iconSize: [28, 28],
-    iconAnchor: [14, 14],
+    html: n > 1
+      ? `<div class="whale-marker group">${n}</div>`
+      : (first.number != null
+        ? `<div class="whale-marker">${first.number}</div>`
+        : `<div class="whale-marker no-num"></div>`),
+    iconSize: n > 1 ? [32, 32] : [28, 28],
+    iconAnchor: n > 1 ? [16, 16] : [14, 14],
   });
-  const marker = L.marker([w.lat, w.lng], { icon }).addTo(map);
-  const lines = [`<b>${w.name}${w.number != null ? " #" + w.number : ""}</b> — ${w.date}`,
-    `Found: ${w.place}`];
-  if (w.note) lines.push(w.note);
-  if (w.url) lines.push(`<a href="${w.url}" target="_blank">Instagram post</a>`);
-  marker.bindPopup(lines.join("<br>"));
-  markers.push(marker);
+  const marker = L.marker([first.lat, first.lng], { icon }).addTo(map);
+  if (n > 1) {
+    const rows = group.slice()
+      .sort((a, b) => b.date.localeCompare(a.date))
+      .map(g => `<b>${g.name}${g.number != null ? " #" + g.number : ""}</b> — ${g.date}` +
+        (g.url ? ` <a href="${g.url}" target="_blank">post</a>` : ""));
+    marker.bindPopup(`<b>${n} whales here</b> — ${first.place}<br>` + rows.join("<br>"));
+    marker.bindTooltip(`${n} whales here`);
+  } else {
+    const lines = [`<b>${first.name}${first.number != null ? " #" + first.number : ""}</b> — ${first.date}`,
+      `Found: ${first.place}`];
+    if (first.note) lines.push(first.note);
+    if (first.url) lines.push(`<a href="${first.url}" target="_blank">Instagram post</a>`);
+    marker.bindPopup(lines.join("<br>"));
+  }
+  for (const g of group) g.marker = marker;
 }
 
 // ------------------------------------------------------------------
 // THE LIST — same data, rendered as text under the map, newest first
 // by Instagram post date, 20 whales per page. Click a whale's name
 // to fly the map to it and open its popup; the search box filters
-// the list by name (and jumps back to page 1).
+// the list by name, place, or number (and jumps back to page 1).
 // ------------------------------------------------------------------
 const PAGE_SIZE = 20;
 let currentPage = 1;
@@ -211,7 +231,11 @@ function renderPager(total, totalPages) {
 
 function renderList(query) {
   const q = query.trim().toLowerCase();
-  const shown = q ? sorted.filter(w => w.name.toLowerCase().includes(q)) : sorted;
+  const shown = q ? sorted.filter(w =>
+    w.name.toLowerCase().includes(q) ||
+    w.place.toLowerCase().includes(q) ||
+    (w.number != null && String(w.number).includes(q))
+  ) : sorted;
   const totalPages = Math.max(1, Math.ceil(shown.length / PAGE_SIZE));
   if (currentPage > totalPages) currentPage = totalPages;
   const start = (currentPage - 1) * PAGE_SIZE;
@@ -238,7 +262,7 @@ function renderList(query) {
     nameBtn.addEventListener("click", () => {
       document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
       map.setView([w.lat, w.lng], 17, { animate: true });
-      markers[w.idx].openPopup();
+      w.marker.openPopup();
     });
     const tag = document.createElement("span");
     tag.className = "tag found";
