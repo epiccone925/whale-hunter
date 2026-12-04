@@ -41,6 +41,13 @@ windows, the floors, the walls, and the ceilings, plus furniture, signs,
 and any visible landmarks. For example, the Starr Reading Room is
 recognizable by its carved wood paneling and old bookshelves, and a
 residential college courtyard by its distinctive doors and stonework.
+Bass Library and Sterling Memorial Library are in the same building and
+are easy to confuse — Bass is the underground library directly below
+Sterling. Tell them apart by the room: Bass's reading room has brick
+columns, wooden cabinetry and a scanner/printer station, and octagonal
+study desks with overhead lights. The Sterling stacks are tall, narrow
+aisles of bookshelves with strange-colored brick. If the photo shows
+Bass's reading-room features, say Bass Library, not Sterling.
 The caption that came with the photo is: "{caption}"
 (It may or may not name the place — use it only as a hint, trust the photo.)
 What specific Yale place is shown? Name the most specific place you can — a
@@ -66,6 +73,10 @@ the same brick color and design, the same stone, the same door style, the
 same carved woodwork. For example, the Starr Reading Room is recognizable
 by its carved wood paneling and old bookshelves, and a residential college
 courtyard by its distinctive doors and stonework.
+Bass Library and Sterling Memorial Library are in the same building and
+look similar — Bass's reading room has brick columns, wooden cabinetry
+and octagonal study desks, while the Sterling stacks are tall narrow
+aisles of bookshelves. Match the specific room, not just the building.
 Ignore the small hidden object itself — it is a different object in every
 photo and tells you nothing about the place. Match the background, not
 the object.`;
