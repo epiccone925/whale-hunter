@@ -74,6 +74,10 @@ the same brick color and design, the same stone, the same door style, the
 same carved woodwork. For example, the Starr Reading Room is recognizable
 by its carved wood paneling and old bookshelves, and a residential college
 courtyard by its distinctive doors and stonework.
+Bass Library and Sterling Memorial Library are in the same building and
+look similar — Bass's reading room has brick columns, wooden cabinetry
+and octagonal study desks, while the Sterling stacks are tall narrow
+aisles of bookshelves. Match the specific room, not just the building.
 Ignore the small hidden object itself — it is a different object in every
 photo and tells you nothing about the place. Match the background, not
 the object."""
