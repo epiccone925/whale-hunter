@@ -1,2650 +1,2662 @@
 {
-  "photos": [
-    {
-      "file": "sterling_sunset_cross_campus.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "tower",
-        "gothic",
-        "sunset",
-        "lawn",
-        "cross campus"
-      ]
-    },
-    {
-      "file": "je_courtyard_friends.jpg",
-      "place": "Jonathan Edwards College",
-      "tags": [
-        "courtyard",
-        "lawn",
-        "benches",
-        "brick",
-        "table"
-      ]
-    },
-    {
-      "file": "cross_campus_distant_sterling.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "lawn",
-        "trees",
-        "path",
-        "distant tower",
-        "dusk"
-      ]
-    },
-    {
-      "file": "sss_tower_rainbow.jpg",
-      "place": "Sheffield-Sterling-Strathcona Hall",
-      "tags": [
-        "tower",
-        "gothic",
-        "rainbow",
-        "street",
-        "sunset"
-      ]
-    },
-    {
-      "file": "woolsey_grove_street.jpg",
-      "place": "Woolsey Hall",
-      "tags": [
-        "street",
-        "grove street",
-        "sunset",
-        "stone building"
-      ]
-    },
-    {
-      "file": "je_courtyard_wide.jpg",
-      "place": "Jonathan Edwards College",
-      "tags": [
-        "courtyard",
-        "lawn",
-        "benches",
-        "flower beds",
-        "brick"
-      ]
-    },
-    {
-      "file": "je_garden_sculpture.jpg",
-      "place": "Jonathan Edwards College",
-      "tags": [
-        "garden",
-        "sculpture",
-        "gate",
-        "brick"
-      ]
-    },
-    {
-      "file": "haas_arts_library_orange_carpet.jpg",
-      "place": "Robert B. Haas Family Arts Library",
-      "tags": [
-        "library",
-        "orange carpet",
-        "red floor",
-        "periodicals",
-        "concrete",
-        "bookshelves"
-      ]
-    },
-    {
-      "file": "pierson_college_courtyard.jpg",
-      "place": "Pierson College",
-      "tags": [
-        "courtyard",
-        "lawn",
-        "adirondack chairs",
-        "brick",
-        "trees"
-      ]
-    },
-    {
-      "file": "commons_dining_hall.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "dining hall",
-        "long tables",
-        "chandeliers",
-        "wooden beams",
-        "arched ceiling"
-      ]
-    },
-    {
-      "file": "trumbull_college_courtyard.jpg",
-      "place": "Trumbull College",
-      "tags": [
-        "courtyard",
-        "hammocks",
-        "lawn",
-        "red chairs",
-        "sterling tower in background",
-        "stone archway"
-      ]
-    },
-    {
-      "file": "sterling_stacks.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "stacks",
-        "bookshelves",
-        "call numbers",
-        "book cart",
-        "fluorescent lights"
-      ]
-    },
-    {
-      "file": "sterling_main_corridor.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "main corridor",
-        "entrance hall",
-        "coffered ceiling",
-        "striped columns",
-        "gothic arches",
-        "mural"
-      ]
-    },
-    {
-      "file": "silliman_college_courtyard.jpg",
-      "place": "Silliman College",
-      "tags": [
-        "courtyard",
-        "lawn",
-        "volleyball",
-        "red brick",
-        "cupola",
-        "spire in background"
-      ]
-    },
-    {
-      "file": "sss_lecture_hall_114.jpg",
-      "place": "Sheffield-Sterling-Strathcona Hall",
-      "tags": [
-        "lecture hall",
-        "114",
-        "stage",
-        "blackboard",
-        "painted ceiling",
-        "wood paneling",
-        "red curtains"
-      ]
-    },
-    {
-      "file": "branford_courtyard_lawn.jpg",
-      "place": "Branford College",
-      "tags": [
-        "courtyard",
-        "lawn",
-        "stone building",
-        "gables",
-        "adirondack chair",
-        "blue sky"
-      ]
-    },
-    {
-      "file": "branford_courtyard_tower.jpg",
-      "place": "Branford College",
-      "tags": [
-        "courtyard",
-        "lawn",
-        "trees",
-        "tower in background",
-        "benches",
-        "stone building"
-      ]
-    },
-    {
-      "file": "branford_courtyard_harkness.jpg",
-      "place": "Branford College",
-      "tags": [
-        "courtyard",
-        "lawn",
-        "harkness tower",
-        "trees",
-        "stone building"
-      ]
-    },
-    {
-      "file": "beinecke_interior_book_tower.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "glass book tower",
-        "rare books",
-        "marble",
-        "interior",
-        "bookshelves"
-      ]
-    },
-    {
-      "file": "beinecke_exterior_plaza.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "exterior",
-        "marble grid",
-        "plaza",
-        "dusk",
-        "outdoor tables"
-      ]
-    },
-    {
-      "file": "woolsey_schwarzman_plaza.jpg",
-      "place": "Woolsey Hall",
-      "tags": [
-        "schwarzman center",
-        "plaza",
-        "dome",
-        "columns",
-        "flagpole",
-        "dusk"
-      ]
-    },
-    {
-      "file": "old_campus_statue.jpg",
-      "place": "Old Campus",
-      "tags": [
-        "statue",
-        "autumn",
-        "fallen leaves",
-        "pumpkin on statue",
-        "pedestal"
-      ]
-    },
-    {
-      "file": "ingalls_rink_interior_stands.jpg",
-      "place": "Ingalls Rink",
-      "tags": [
-        "ice rink",
-        "american flag",
-        "championship banners",
-        "scoreboard",
-        "wooden bleachers",
-        "arched roof"
-      ]
-    },
-    {
-      "file": "ingalls_rink_interior_scoreboard.jpg",
-      "place": "Ingalls Rink",
-      "tags": [
-        "ice rink",
-        "american flag",
-        "scoreboard",
-        "netting",
-        "banners"
-      ]
-    },
-    {
-      "file": "ingalls_rink_ncaa_trophy.jpg",
-      "place": "Ingalls Rink",
-      "tags": [
-        "ncaa trophy",
-        "2013",
-        "national champion",
-        "ice hockey",
-        "display case"
-      ]
-    },
-    {
-      "file": "ingalls_rink_broomball.jpg",
-      "place": "Ingalls Rink",
-      "tags": [
-        "ice rink",
-        "broomball",
-        "players",
-        "helmets",
-        "yale shirts"
-      ]
-    },
-    {
-      "file": "elm_cafe_counter.jpg",
-      "place": "The Elm",
-      "tags": [
-        "cafe",
-        "counter",
-        "schwarzman center",
-        "woolsey hall"
-      ]
-    },
-    {
-      "file": "elm_dining_hall.jpg",
-      "place": "The Elm",
-      "tags": [
-        "dining hall",
-        "wooden arches",
-        "colorful chairs",
-        "schwarzman center",
-        "woolsey hall"
-      ]
-    },
-    {
-      "file": "arwa_coffee_counter.jpg",
-      "place": "Arwa Coffee",
-      "tags": [
-        "cafe counter",
-        "takeaway containers",
-        "napkin holder",
-        "arched neon sign"
-      ]
-    },
-    {
-      "file": "snow_rosenkranz_tables.jpg",
-      "place": "Rosenkranz Hall",
-      "tags": [
-        "night flash",
-        "red perforated metal tables",
-        "red mesh chairs",
-        "lamppost",
-        "hedge"
-      ]
-    },
-    {
-      "file": "purple_fenway_crates.jpg",
-      "place": "Fenway Park",
-      "tags": [
-        "red plastic crates",
-        "FANTINI crates",
-        "stadium service area"
-      ]
-    },
-    {
-      "file": "pumpkin_pie_union_league.jpg",
-      "place": "Union League Cafe",
-      "tags": [
-        "brick walkway",
-        "stone steps",
-        "stone ledge",
-        "planter"
-      ]
-    },
-    {
-      "file": "trumbully_courtyard_night.jpg",
-      "place": "Trumbull College",
-      "tags": [
-        "night",
-        "ivy groundcover",
-        "tree base",
-        "courtyard"
-      ]
-    },
-    {
-      "file": "antoinutte_branford_table.jpg",
-      "place": "Branford College",
-      "tags": [
-        "wooden table",
-        "ornate iron gate",
-        "courtyard",
-        "autumn leaves"
-      ]
-    },
-    {
-      "file": "pauli_murray_dining.jpg",
-      "place": "Pauli Murray College",
-      "tags": [
-        "wood paneling",
-        "interior",
-        "dining hall"
-      ]
-    },
-    {
-      "file": "posy_morse_rain.jpg",
-      "place": "Morse College",
-      "tags": [
-        "night",
-        "rain",
-        "wet pavement",
-        "railing"
-      ]
-    },
-    {
-      "file": "spiderwhale_hq_sanitizer.jpg",
-      "place": "Humanities Quadrangle",
-      "tags": [
-        "hand sanitizer station",
-        "Clean your hands sign",
-        "pug poster"
-      ]
-    },
-    {
-      "file": "maeve_saybrook_pumpkin.jpg",
-      "place": "Saybrook College",
-      "tags": [
-        "carved pumpkin",
-        "candles",
-        "stone wall"
-      ]
-    },
-    {
-      "file": "dot_old_campus_tree.jpg",
-      "place": "Old Campus",
-      "tags": [
-        "tree base",
-        "leaf litter",
-        "lawn"
-      ]
-    },
-    {
-      "file": "pierre_sun_pierson_post.jpg",
-      "place": "Pierson College",
-      "tags": [
-        "granite post",
-        "brick wall",
-        "cobblestones"
-      ]
-    },
-    {
-      "file": "posy_morse_ledge.jpg",
-      "place": "Morse College",
-      "tags": [
-        "night",
-        "rain",
-        "wet stone ledge",
-        "string lights",
-        "patio"
-      ]
-    },
-    {
-      "file": "grace_hopper_connect4.jpg",
-      "place": "Grace Hopper College",
-      "tags": [
-        "giant Connect Four",
-        "lawn",
-        "outdoor game"
-      ]
-    },
-    {
-      "file": "hattie_old_campus_post.jpg",
-      "place": "Old Campus",
-      "tags": [
-        "wooden post",
-        "top hat",
-        "name tag"
-      ]
-    },
-    {
-      "file": "ababa_je_ledge.jpg",
-      "place": "Jonathan Edwards College",
-      "tags": [
-        "stone ledge",
-        "window",
-        "greenery"
-      ]
-    },
-    {
-      "file": "dolly_elm_corner.jpg",
-      "place": "The Elm",
-      "tags": [
-        "tiled corner",
-        "wood paneling",
-        "cafe interior"
-      ]
-    },
-    {
-      "file": "gatsby_pierson_dining.jpg",
-      "place": "Pierson College",
-      "tags": [
-        "dining hall interior",
-        "gold bow",
-        "pearl necklace",
-        "candle",
-        "dark wood floor"
-      ]
-    },
-    {
-      "file": "fern_mcclellan_wall.jpg",
-      "place": "McClellan Hall",
-      "tags": [
-        "brick wall base",
-        "stone ledge",
-        "mulch bed",
-        "fluffy whale"
-      ]
-    },
-    {
-      "file": "tomas_woolsey_fence.jpg",
-      "place": "Woolsey Hall",
-      "tags": [
-        "tomato whale",
-        "iron fence",
-        "mulch bed",
-        "ferns"
-      ]
-    },
-    {
-      "file": "blondie_rosenfeld_bench.jpg",
-      "place": "Rosenfeld Hall",
-      "tags": [
-        "night",
-        "wooden bench",
-        "fluffy blonde whale",
-        "blue light"
-      ]
-    },
-    {
-      "file": "passion_broadway_island_tree.jpg",
-      "place": "Broadway Island",
-      "tags": [
-        "tree fork",
-        "maroon whale",
-        "park island"
-      ]
-    },
-    {
-      "file": "hoop_menacc_ledge.jpg",
-      "place": "Middle Eastern and North African Cultural Community",
-      "tags": [
-        "brick building",
-        "stone ledge",
-        "tiny orange whale"
-      ]
-    },
-    {
-      "file": "claire_stiles_gate.jpg",
-      "place": "Ezra Stiles College",
-      "tags": [
-        "pink whale",
-        "stone ledge",
-        "iron gate"
-      ]
-    },
-    {
-      "file": "four_seasons_ingalls_collage.jpg",
-      "place": "Ingalls Rink",
-      "tags": [
-        "four seasons collage",
-        "Ingalls Rink roof",
-        "Spring Summer Autumn Winter"
-      ]
-    },
-    {
-      "file": "candee_old_campus_bench.jpg",
-      "place": "Old Campus",
-      "tags": [
-        "night",
-        "wooden bench",
-        "stone pavers",
-        "multicolored whale"
-      ]
-    },
-    {
-      "file": "rosamund_cross_campus_steps.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "pink whale",
-        "flower hat",
-        "stone steps",
-        "evergreen",
-        "pine needles"
-      ]
-    },
-    {
-      "file": "humphrey_silliman_ivy.jpg",
-      "place": "Silliman College",
-      "tags": [
-        "gray whale",
-        "ivy",
-        "brick wall",
-        "tree branches"
-      ]
-    },
-    {
-      "file": "bianca_pierson_azaleas.jpg",
-      "place": "Pierson College",
-      "tags": [
-        "azalea flowers",
-        "dense foliage",
-        "whale barely visible"
-      ]
-    },
-    {
-      "file": "salvia_graduate_restaurant.jpg",
-      "place": "The Graduate New Haven",
-      "tags": [
-        "restaurant interior",
-        "Delft tiles",
-        "chandelier",
-        "chef hat",
-        "dark wood counter"
-      ]
-    },
-    {
-      "file": "hyacinth_franklin_pansies.jpg",
-      "place": "Franklin College",
-      "tags": [
-        "pansies",
-        "flower pot",
-        "matching flowers",
-        "brick wall"
-      ]
-    },
-    {
-      "file": "whistie_sterling_stacks.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "stacks",
-        "window",
-        "note card",
-        "tiled wall",
-        "dark purple whale"
-      ]
-    },
-    {
-      "file": "mr_sunshine_bingham_basement.jpg",
-      "place": "Bingham Hall",
-      "tags": [
-        "basement hallway",
-        "mesh bench",
-        "yellow whale",
-        "tiled floor",
-        "cardboard boxes"
-      ]
-    },
-    {
-      "file": "birdie_havenly_counter.jpg",
-      "place": "Havenly",
-      "tags": [
-        "Middle Eastern cafe",
-        "wooden counter",
-        "lantern",
-        "Arabic sign",
-        "baklava poster",
-        "red stools"
-      ]
-    },
-    {
-      "file": "cherry_arethusa_newhaven.jpg",
-      "place": "Arethusa Farm Dairy — New Haven",
-      "tags": [
-        "ice cream shop window",
-        "Arethusa sign",
-        "wrought iron gate",
-        "milk can",
-        "patio poster"
-      ]
-    },
-    {
-      "file": "goldie_afroam_brick_corner.jpg",
-      "place": "Afro-American Cultural Center",
-      "tags": [
-        "brick corner",
-        "downspout",
-        "note card",
-        "golden hour"
-      ]
-    },
-    {
-      "file": "goldie_afroam_downspout.jpg",
-      "place": "Afro-American Cultural Center",
-      "tags": [
-        "brick corner",
-        "downspout",
-        "note card",
-        "golden sunlight"
-      ]
-    },
-    {
-      "file": "garrett_grey_matter_kohut.jpg",
-      "place": "Grey Matter Books",
-      "tags": [
-        "pumpkin whale",
-        "Kohut books",
-        "bookshelf"
-      ]
-    },
-    {
-      "file": "monet_merwins_door.jpg",
-      "place": "Merwin's Art Shop",
-      "tags": [
-        "light blue bird",
-        "dark bow",
-        "stone ledge",
-        "glass door",
-        "framed art"
-      ]
-    },
-    {
-      "file": "claudette_hopper_bench.jpg",
-      "place": "Grace Hopper College",
-      "tags": [
-        "white bunny",
-        "stone ledge",
-        "wooden bench",
-        "bicycles"
-      ]
-    },
-    {
-      "file": "daisy_luce_pink_table.jpg",
-      "place": "Luce Hall",
-      "tags": [
-        "yellow chick",
-        "pink perforated table",
-        "stone building",
-        "snow patches"
-      ]
-    },
-    {
-      "file": "bisou_sterling_front.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "night",
-        "stone ledge",
-        "arched window",
-        "red and white whale"
-      ]
-    },
-    {
-      "file": "iftar_dwight_basket.jpg",
-      "place": "Dwight Hall",
-      "tags": [
-        "indoor",
-        "woven basket",
-        "gray whale",
-        "dark"
-      ]
-    },
-    {
-      "file": "mei_erm_whiteboard.jpg",
-      "place": "ER&M Building",
-      "tags": [
-        "whiteboard",
-        "whiteboard tray",
-        "pink whale",
-        "marker tray"
-      ]
-    },
-    {
-      "file": "sam_sterling_stacks_window.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "stacks",
-        "window sill",
-        "tile wall",
-        "teal striped whale"
-      ]
-    },
-    {
-      "file": "drake_rosenkranz_table.jpg",
-      "place": "Rosenkranz Hall",
-      "tags": [
-        "indoor table",
-        "snowy window",
-        "tower view",
-        "striped whale"
-      ]
-    },
-    {
-      "file": "eloise_wlh_basement.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "basement",
-        "dark floor",
-        "pink and white whale"
-      ]
-    },
-    {
-      "file": "candy_schwarzman_gate.jpg",
-      "place": "Woolsey Hall",
-      "tags": [
-        "iron gate",
-        "terrazzo floor",
-        "white whale",
-        "interior"
-      ]
-    },
-    {
-      "file": "bozo_watson_scooter.jpg",
-      "place": "Watson Center",
-      "tags": [
-        "party hat",
-        "blue scooter",
-        "glass door"
-      ]
-    },
-    {
-      "file": "demogorgon_kline_carpet.jpg",
-      "place": "Kline Tower",
-      "tags": [
-        "demogorgon flower face",
-        "gray carpet",
-        "baseboard"
-      ]
-    },
-    {
-      "file": "sunset_sterling_fountain.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "stone drinking fountain",
-        "orange gradient whale"
-      ]
-    },
-    {
-      "file": "anzu_schwarzman_sign.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "yellow whale",
-        "green stem",
-        "blue sign",
-        "QR code"
-      ]
-    },
-    {
-      "file": "nana_pierson_snow.jpg",
-      "place": "Pierson College",
-      "tags": [
-        "snow",
-        "black railing",
-        "brick wall",
-        "tiny whale"
-      ]
-    },
-    {
-      "file": "tilly_gheav_snacks.jpg",
-      "place": "Good Nature Market",
-      "tags": [
-        "snack bags",
-        "Purps matcha bags",
-        "shelf",
-        "whale barely visible"
-      ]
-    },
-    {
-      "file": "freckles_kline_poster.jpg",
-      "place": "Kline Biology Tower",
-      "tags": [
-        "bulletin board",
-        "science poster",
-        "tangled cables",
-        "wooden shelf"
-      ]
-    },
-    {
-      "file": "neo_luce_snow.jpg",
-      "place": "Luce Hall",
-      "tags": [
-        "snow",
-        "stone wall",
-        "evergreen branches",
-        "whale half-buried"
-      ]
-    },
-    {
-      "file": "butter_phelps_radiator.jpg",
-      "place": "Phelps Hall",
-      "tags": [
-        "pale yellow whale",
-        "white ledge",
-        "peeling paint",
-        "corner"
-      ]
-    },
-    {
-      "file": "jillian_td_corner.jpg",
-      "place": "Timothy Dwight College",
-      "tags": [
-        "white paneled corner",
-        "note card",
-        "no whale visible"
-      ]
-    },
-    {
-      "file": "rapunzel_becton_statue.jpg",
-      "place": "Becton Center",
-      "tags": [
-        "purple and yellow whale",
-        "pink bow",
-        "bronze statue base"
-      ]
-    },
-    {
-      "file": "teagan_akw_doorstep.jpg",
-      "place": "Arthur K. Watson Hall",
-      "tags": [
-        "brownstone doorstep",
-        "white door",
-        "downspout",
-        "fallen leaves"
-      ]
-    },
-    {
-      "file": "hunter_wlh_stairwell.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "stairwell",
-        "black handrail",
-        "dark green whale",
-        "window"
-      ]
-    },
-    {
-      "file": "scarfy_marx_workstation.jpg",
-      "place": "Marx Library",
-      "tags": [
-        "financial workstation sign",
-        "library tables",
-        "green whale",
-        "brown scarf"
-      ]
-    },
-    {
-      "file": "wallace_schwarzman_presidents.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "presidents room doors",
-        "teal whale",
-        "polished floor"
-      ]
-    },
-    {
-      "file": "cotton_candy_dwight_ledge.jpg",
-      "place": "Dwight Hall",
-      "tags": [
-        "light blue whale",
-        "pink patches",
-        "stone ledge",
-        "dark stone wall"
-      ]
-    },
-    {
-      "file": "charcoal_hopper_coke.jpg",
-      "place": "Grace Hopper College",
-      "tags": [
-        "dark whale",
-        "red coca cola fridge",
-        "basement"
-      ]
-    },
-    {
-      "file": "sorbet_bass_green_wall.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "green wall",
-        "doorway",
-        "no whale visible"
-      ]
-    },
-    {
-      "file": "sorbet_bass_handrail.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "pink yellow whale",
-        "black stair handrail",
-        "stairwell"
-      ]
-    },
-    {
-      "file": "charlie_beinecke_interior.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "maroon whale",
-        "granite ledge",
-        "marble columns",
-        "lit windows"
-      ]
-    },
-    {
-      "file": "elihu_starr_bookshelf.jpg",
-      "place": "Starr Reading Room",
-      "tags": [
-        "old bookshelves",
-        "carved wood paneling",
-        "tiny whale behind books"
-      ]
-    },
-    {
-      "file": "jazzy_drama_wall.jpg",
-      "place": "Yale School of Drama",
-      "tags": [
-        "lavender whale",
-        "stone wall base",
-        "black box",
-        "leaves"
-      ]
-    },
-    {
-      "file": "rosebud_branford_door.jpg",
-      "place": "Branford College",
-      "tags": [
-        "pink whale",
-        "stone ledge",
-        "wooden door",
-        "brick"
-      ]
-    },
-    {
-      "file": "tina_wlh_bench.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "variegated yarn whale",
-        "weathered wooden bench",
-        "greenery"
-      ]
-    },
-    {
-      "file": "sparkles_hq_back_entrance.jpg",
-      "place": "Humanities Quadrangle",
-      "tags": [
-        "blue sparkly whale",
-        "stone ledge",
-        "black iron railing",
-        "ginkgo leaves"
-      ]
-    },
-    {
-      "file": "my_melody_berkeley_board.jpg",
-      "place": "Berkeley College",
-      "tags": [
-        "my melody whale",
-        "bulletin board",
-        "posters",
-        "dark interior"
-      ]
-    },
-    {
-      "file": "hello_kitty_law_entryway.jpg",
-      "place": "Yale Law School",
-      "tags": [
-        "hello kitty whale",
-        "stone entryway",
-        "carved doorframe"
-      ]
-    },
-    {
-      "file": "cetus_bass_astronomy.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "black whale",
-        "astronomy books",
-        "bass library label"
-      ]
-    },
-    {
-      "file": "pompompurin_davies_bench.jpg",
-      "place": "Davies Auditorium",
-      "tags": [
-        "yellow whale",
-        "terrazzo floor",
-        "wooden bench",
-        "concrete wall"
-      ]
-    },
-    {
-      "file": "wraith_272_elm_lobby.jpg",
-      "place": "272 Elm St",
-      "tags": [
-        "cream ghost whale",
-        "windowsill",
-        "glass door",
-        "brick pavement"
-      ]
-    },
-    {
-      "file": "skully_alexander_walk.jpg",
-      "place": "Yale Law School",
-      "tags": [
-        "skull whale",
-        "granite ledge",
-        "night",
-        "street lamps",
-        "white wall"
-      ]
-    },
-    {
-      "file": "tuxedo_sam_lc_door.jpg",
-      "place": "Linsly-Chittenden Hall",
-      "tags": [
-        "blue whale peeking",
-        "wooden door",
-        "terracotta tile floor"
-      ]
-    },
-    {
-      "file": "chococat_hq_corner.jpg",
-      "place": "Humanities Quadrangle",
-      "tags": [
-        "black whale in dark corner",
-        "marble ledge",
-        "terracotta tile"
-      ]
-    },
-    {
-      "file": "pumpkin_franklin_meter.jpg",
-      "place": "Franklin College",
-      "tags": [
-        "orange pumpkin whale",
-        "parking meter",
-        "street",
-        "parked cars"
-      ]
-    },
-    {
-      "file": "count_wacula_luce_wall.jpg",
-      "place": "Luce Hall",
-      "tags": [
-        "vampire whale",
-        "black and white",
-        "cream wall",
-        "stone tile floor"
-      ]
-    },
-    {
-      "file": "frankenstein_wlh_mail.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "green frankenstein whale",
-        "wooden mail cubbies",
-        "blue sticker"
-      ]
-    },
-    {
-      "file": "arachne_sterling_spiral.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "dark purple spider whale",
-        "stone newel post",
-        "spiral stairs to Bass",
-        "stone block wall"
-      ]
-    },
-    {
-      "file": "happy_beinecke_plaza.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "brown whale",
-        "granite ledge",
-        "iron fence",
-        "yew bush with red berries"
-      ]
-    },
-    {
-      "file": "candy_bass_bookshelf.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "pink whale",
-        "bookshelf",
-        "bass library label",
-        "selected stories"
-      ]
-    },
-    {
-      "file": "iris_hq_courtyard_tree.jpg",
-      "place": "Humanities Quadrangle",
-      "tags": [
-        "rainbow whale",
-        "tree trunk",
-        "night",
-        "hq courtyard"
-      ]
-    },
-    {
-      "file": "smeeski_je_bench.jpg",
-      "place": "Jonathan Edwards College",
-      "tags": [
-        "small green whale",
-        "wooden bench",
-        "night",
-        "stone wall"
-      ]
-    },
-    {
-      "file": "squiggles_schwarzman_quote.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "green jellyfish whale",
-        "railing",
-        "read the future by the past quote",
-        "lattice window"
-      ]
-    },
-    {
-      "file": "wiffy_schwarzman_stairwell.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "tiny white whale",
-        "stairwell corner",
-        "radiator",
-        "rubber floor mat"
-      ]
-    },
-    {
-      "file": "woris_philosophy_column.jpg",
-      "place": "Yale Philosophy Department",
-      "tags": [
-        "brown whale",
-        "yellow scarf",
-        "stone column base",
-        "brick paving"
-      ]
-    },
-    {
-      "file": "claudia_rosenkranz_plant.jpg",
-      "place": "Rosenkranz Hall",
-      "tags": [
-        "blue whale",
-        "yellow flower",
-        "potted plant",
-        "variegated leaves"
-      ]
-    },
-    {
-      "file": "egghead_beinecke_plaza.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "yellow egg whale",
-        "stone pillar base",
-        "granite pavement",
-        "beinecke plaza stone ground"
-      ]
-    },
-    {
-      "file": "whaleski_kline_brick.jpg",
-      "place": "Kline Biology Tower",
-      "tags": [
-        "small green whale",
-        "brown brick wall",
-        "black handrail",
-        "terrazzo floor"
-      ]
-    },
-    {
-      "file": "leif_yaa_ivy.jpg",
-      "place": "Yale Alumni Association",
-      "tags": [
-        "tiny yellow-green whale",
-        "dense ivy",
-        "stuck in leaves"
-      ]
-    },
-    {
-      "file": "peaches_arethusa_newhaven.jpg",
-      "place": "Arethusa Farm Dairy — New Haven",
-      "tags": [
-        "pink peach whale",
-        "a-frame sign",
-        "arethusa shopfront",
-        "green fence"
-      ]
-    },
-    {
-      "file": "zippy_bass_board.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "brown whale",
-        "bulletin board",
-        "matriculate poster",
-        "moth poster",
-        "whale 184"
-      ]
-    },
-    {
-      "file": "ms_maple_gryphons_fence.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "tiny red whale",
-        "ornate iron fence",
-        "ivy",
-        "outside gryphons"
-      ]
-    },
-    {
-      "file": "gramps_chaplains_freezer.jpg",
-      "place": "Chaplain's Office",
-      "tags": [
-        "gray whale",
-        "freezer",
-        "ice cream treats"
-      ]
-    },
-    {
-      "file": "agnes_bass_bookshelf.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "white whale",
-        "purple pompom",
-        "bookshelf",
-        "bass library label"
-      ]
-    },
-    {
-      "file": "princess_diana_ingalls_window.jpg",
-      "place": "Ingalls Rink",
-      "tags": [
-        "blue whale",
-        "yellow crown",
-        "wooden ledge",
-        "window reflection",
-        "harkness tower"
-      ]
-    },
-    {
-      "file": "froggy_davies_cinderblock.jpg",
-      "place": "Davies Auditorium",
-      "tags": [
-        "green frog whale",
-        "cinder block hole"
-      ]
-    },
-    {
-      "file": "deerdra_tsai_bollard.jpg",
-      "place": "Tsai CITY",
-      "tags": [
-        "brown deer whale",
-        "white bollard",
-        "grass",
-        "trees"
-      ]
-    },
-    {
-      "file": "whalosaurus_peabody_diorama.jpg",
-      "place": "Peabody Museum",
-      "tags": [
-        "tiny teal whale",
-        "dragonfly diorama",
-        "museum display case",
-        "yellow wall"
-      ]
-    },
-    {
-      "file": "iris_bingham_fence.jpg",
-      "place": "Bingham Hall",
-      "tags": [
-        "purple whale",
-        "stone ledge",
-        "twisted iron fence",
-        "pizza"
-      ]
-    },
-    {
-      "file": "snoopy_marsh_window.jpg",
-      "place": "Marsh Hall",
-      "tags": [
-        "white snoopy whale",
-        "windowsill",
-        "tree view",
-        "parking lot"
-      ]
-    },
-    {
-      "file": "woodstock_trumbull_sculpture.jpg",
-      "place": "Trumbull College",
-      "tags": [
-        "yellow bird whale",
-        "rusty metal sculpture",
-        "stone wall"
-      ]
-    },
-    {
-      "file": "norm_td_townhall.jpg",
-      "place": "Timothy Dwight College",
-      "tags": [
-        "dark green whale",
-        "stone ledge",
-        "note card",
-        "td town hall"
-      ]
-    },
-    {
-      "file": "sarah_kt_lobby.jpg",
-      "place": "Kline Biology Tower",
-      "tags": [
-        "tiny red whale",
-        "leather bench",
-        "brick column",
-        "terrazzo floor",
-        "glass doors"
-      ]
-    },
-    {
-      "file": "mr_winkles_scl_vending.jpg",
-      "place": "Sterling Chemistry Laboratory",
-      "tags": [
-        "gray whale",
-        "vending machine",
-        "cantaloupe reader",
-        "snacks"
-      ]
-    },
-    {
-      "file": "art_yuag_lockers.jpg",
-      "place": "Yale University Art Gallery",
-      "tags": [
-        "striped whale",
-        "water fountain",
-        "wooden locker wall",
-        "key tag 15"
-      ]
-    },
-    {
-      "file": "patchy_davies_statue.jpg",
-      "place": "Davies Auditorium",
-      "tags": [
-        "patchwork whale",
-        "bronze statue foot",
-        "black pedestal",
-        "speckled stone wall"
-      ]
-    },
-    {
-      "file": "willow_lc_gate.jpg",
-      "place": "Linsly-Chittenden Hall",
-      "tags": [
-        "tiny white whale",
-        "iron gate",
-        "red sandstone",
-        "behind lc"
-      ]
-    },
-    {
-      "file": "william_beinecke_plaza.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "blue striped whale",
-        "granite ledge",
-        "yew bushes",
-        "marble facade grid windows"
-      ]
-    },
-    {
-      "file": "wendy_hq_tableleg.jpg",
-      "place": "Humanities Quadrangle",
-      "tags": [
-        "purple whale",
-        "table leg",
-        "terrazzo floor",
-        "speckled wall",
-        "hide and seek"
-      ]
-    },
-    {
-      "file": "wilbur_yealth_ridges.jpg",
-      "place": "Yale Health",
-      "tags": [
-        "red whale",
-        "ridged brick wall",
-        "ledge",
-        "yealth"
-      ]
-    },
-    {
-      "file": "willa_bunny_birch_sss_bench.jpg",
-      "place": "Sheffield-Sterling-Strathcona Hall",
-      "tags": [
-        "two striped whales",
-        "stone bench",
-        "tree",
-        "pink petals",
-        "leaded windows",
-        "behind sss"
-      ]
-    },
-    {
-      "file": "clifford_je_yuag_wall.jpg",
-      "place": "Jonathan Edwards College",
-      "tags": [
-        "giant red whale",
-        "clifford",
-        "black door",
-        "brick wall",
-        "je yuag wall"
-      ]
-    },
-    {
-      "file": "lux_alma_ace_cross_campus.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "creators on bench",
-        "cindy steven maria",
-        "stone wall",
-        "quatrefoil windows",
-        "seniors farewell"
-      ]
-    },
-    {
-      "file": "daniel_wlh_117.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "dark blue whale",
-        "wooden desk",
-        "wlh 117",
-        "wood paneling"
-      ]
-    },
-    {
-      "file": "pina_watson_tree.jpg",
-      "place": "Watson Center",
-      "tags": [
-        "yellow pineapple whale",
-        "tree fork",
-        "lichen bark",
-        "behind watson"
-      ]
-    },
-    {
-      "file": "wren_davenport_corner.jpg",
-      "place": "Davenport College",
-      "tags": [
-        "tiny striped whale",
-        "stone ledge",
-        "red brick wall",
-        "corner"
-      ]
-    },
-    {
-      "file": "terra_rosenfeld_bush.jpg",
-      "place": "Rosenfeld Hall",
-      "tags": [
-        "earth globe whale",
-        "yew bush",
-        "blue green",
-        "earth day"
-      ]
-    },
-    {
-      "file": "sky_obt_grass.jpg",
-      "place": "Off-Broadway Theater",
-      "tags": [
-        "light blue whale",
-        "grass at night",
-        "dancers",
-        "obt"
-      ]
-    },
-    {
-      "file": "gwen_silliman_brick.jpg",
-      "place": "Silliman College",
-      "tags": [
-        "gray whale",
-        "pink belly",
-        "brick arch",
-        "silliman hoc"
-      ]
-    },
-    {
-      "file": "nova_franklin_bench.jpg",
-      "place": "Franklin College",
-      "tags": [
-        "purple whale",
-        "wooden bench at night",
-        "hedges",
-        "franklin murray bench"
-      ]
-    },
-    {
-      "file": "mellow_underground_stairs.jpg",
-      "place": "The Underground",
-      "tags": [
-        "yellow whale",
-        "granite wall corner",
-        "note card",
-        "underground stairs"
-      ]
-    },
-    {
-      "file": "flora_malone_windowsill.jpg",
-      "place": "Malone Engineering Center",
-      "tags": [
-        "blue whale",
-        "white flower",
-        "stone windowsill",
-        "behind malone"
-      ]
-    },
-    {
-      "file": "bdd_pwg_bazaar.jpg",
-      "place": "Payne Whitney Gymnasium",
-      "tags": [
-        "dark navy whale",
-        "white y",
-        "note card",
-        "pwg bazaar",
-        "pre-frosh"
-      ]
-    },
-    {
-      "file": "shweck_beinecke_plaza.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "green shrek whale",
-        "mulch",
-        "black stone",
-        "beinecke plaza"
-      ]
-    },
-    {
-      "file": "winions_trumbull_corner.jpg",
-      "place": "Trumbull College",
-      "tags": [
-        "three yellow minion whales",
-        "stone corner",
-        "stone wall",
-        "outside trumbull"
-      ]
-    },
-    {
-      "file": "joy_cross_campus_leaves.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "hot pink whale",
-        "pink bow",
-        "dry oak leaves",
-        "mossy ledge",
-        "mind over matter"
-      ]
-    },
-    {
-      "file": "hope_cross_campus_branch.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "purple whale",
-        "pink bow",
-        "hanging from branch",
-        "mind over matter"
-      ]
-    },
-    {
-      "file": "chappell_bass_books.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "pink whale",
-        "pink teal hat",
-        "on top of books",
-        "bass stacks"
-      ]
-    },
-    {
-      "file": "earendel_sterling_wood.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "speckled blue whale",
-        "carved wood paneling",
-        "pedestal",
-        "lonely star"
-      ]
-    },
-    {
-      "file": "zizi_toads_ivy.jpg",
-      "place": "Toad's Place",
-      "tags": [
-        "black white speckled whale",
-        "ivy leaves",
-        "metal grate",
-        "steps behind toads"
-      ]
-    },
-    {
-      "file": "beta_kline_window.jpg",
-      "place": "Kline Biology Tower",
-      "tags": [
-        "dusty pink whale",
-        "wooden table",
-        "window",
-        "brick building outside"
-      ]
-    },
-    {
-      "file": "wotoro_kline_table.jpg",
-      "place": "Kline Biology Tower",
-      "tags": [
-        "gray whale",
-        "green leaf",
-        "wooden table",
-        "note card",
-        "window"
-      ]
-    },
-    {
-      "file": "welphaba_saybrook_ledge.jpg",
-      "place": "Saybrook College",
-      "tags": [
-        "green witch whale",
-        "black witch hat",
-        "glasses",
-        "granite ledge",
-        "saybrook guest suite"
-      ]
-    },
-    {
-      "file": "whoker_davenport_disc.jpg",
-      "place": "Davenport College",
-      "tags": [
-        "purple green whale",
-        "red smile",
-        "disc golf basket",
-        "davenport tower",
-        "dport"
-      ]
-    },
-    {
-      "file": "daan_wlh_chair.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "blue whale",
-        "wooden slat chair",
-        "terracotta tile floor",
-        "wlh signature chairs"
-      ]
-    },
-    {
-      "file": "dirk_silliman_tree.jpg",
-      "place": "Silliman College",
-      "tags": [
-        "light blue whale",
-        "tree trunk hump",
-        "silliman courtyard"
-      ]
-    },
-    {
-      "file": "anouk_wlh_tiles.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "sparkly blue whale",
-        "terracotta tile",
-        "black bag",
-        "wlh"
-      ]
-    },
-    {
-      "file": "ada_cross_campus_ledge.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "variegated whale",
-        "stone ledge",
-        "bass entrance",
-        "cross campus"
-      ]
-    },
-    {
-      "file": "mira_steep_railing.jpg",
-      "place": "Steep Cafe",
-      "tags": [
-        "fuzzy pink whale",
-        "wooden railing",
-        "glass",
-        "steep"
-      ]
-    },
-    {
-      "file": "beatrix_marx_armchair.jpg",
-      "place": "Marx Library",
-      "tags": [
-        "purple pink whale",
-        "patterned armchair",
-        "note card",
-        "marx library"
-      ]
-    },
-    {
-      "file": "peaches_pierson_night.jpg",
-      "place": "Pierson College",
-      "tags": [
-        "orange peach whale",
-        "stone ledge at night",
-        "purple light",
-        "outside pierson"
-      ]
-    },
-    {
-      "file": "avocado_wlh_corner.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "dark avocado whale",
-        "wall corner",
-        "terracotta tile",
-        "wlh"
-      ]
-    },
-    {
-      "file": "kiwi_murray_bench.jpg",
-      "place": "Pauli Murray College",
-      "tags": [
-        "dark kiwi whale",
-        "wooden bench at night",
-        "murray"
-      ]
-    },
-    {
-      "file": "pedro_percy_peter_cross_campus.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "three green pea whales",
-        "pea pod",
-        "wooden bench armrest",
-        "cross campus"
-      ]
-    },
-    {
-      "file": "borris_ingalls_rink.jpg",
-      "place": "Ingalls Rink",
-      "tags": [
-        "blue gray shark whale",
-        "wooden ledge",
-        "ice rink",
-        "crowd",
-        "boola boola"
-      ]
-    },
-    {
-      "file": "toucan_hq_courtyard.jpg",
-      "place": "Humanities Quadrangle",
-      "tags": [
-        "rainbow striped whale",
-        "stone ledge",
-        "bare branches",
-        "hq courtyard"
-      ]
-    },
-    {
-      "file": "lavender_peabody_exterior.jpg",
-      "place": "Peabody Museum",
-      "tags": [
-        "purple pink gold whale",
-        "granite pavement",
-        "brown stone wall",
-        "outside peabody"
-      ]
-    },
-    {
-      "file": "christian_omni_couch.jpg",
-      "place": "Omni New Haven Hotel",
-      "tags": [
-        "tiny red whale",
-        "burlap pillow",
-        "dark green velvet couch",
-        "framed calligraphy",
-        "omni lobby"
-      ]
-    },
-    {
-      "file": "ivy_commons_rail.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "tiny blue whale",
-        "green bow",
-        "wooden handrail",
-        "marble wall",
-        "commons sign"
-      ]
-    },
-    {
-      "file": "candy_old_campus_statue.jpg",
-      "place": "Old Campus",
-      "tags": [
-        "blue whale",
-        "yellow flower",
-        "woolsey statue foot",
-        "old campus"
-      ]
-    },
-    {
-      "file": "clorox_malone_windowsill.jpg",
-      "place": "Malone Engineering Center",
-      "tags": [
-        "fuzzy pink whale",
-        "windowsill",
-        "snowy street",
-        "malone"
-      ]
-    },
-    {
-      "file": "scrub_whaley_lb_books.jpg",
-      "place": "Linonia and Brothers Room",
-      "tags": [
-        "fuzzy multicolor whale",
-        "bookshelf",
-        "l&b spine labels",
-        "linonia and brothers"
-      ]
-    },
-    {
-      "file": "windex_saybrook_sculpture.jpg",
-      "place": "Saybrook College",
-      "tags": [
-        "fluffy light blue whale",
-        "stone sculpture",
-        "saybrook courtyard",
-        "snow"
-      ]
-    },
-    {
-      "file": "febreeze_kline_window.jpg",
-      "place": "Kline Biology Tower",
-      "tags": [
-        "fuzzy purple whale",
-        "table by window",
-        "snowy plaza",
-        "kline"
-      ]
-    },
-    {
-      "file": "lysol_mason_lab.jpg",
-      "place": "Mason Laboratory",
-      "tags": [
-        "fluffy light blue whale",
-        "dark counter",
-        "metal railing",
-        "mason laboratory"
-      ]
-    },
-    {
-      "file": "rose_wlh_windowsill.jpg",
-      "place": "William L. Harkness Hall",
-      "tags": [
-        "pink whale",
-        "rose on head",
-        "note card #98",
-        "windowsill",
-        "wooden door frame",
-        "wlh"
-      ]
-    },
-    {
-      "file": "cupid_glc_carpet.jpg",
-      "place": "Good Life Center",
-      "tags": [
-        "pink whale",
-        "patterned carpet",
-        "wooden corner",
-        "glc",
-        "weak - carpet pattern only"
-      ]
-    },
-    {
-      "file": "peri_hq_bookshelf.jpg",
-      "place": "Humanities Quadrangle",
-      "tags": [
-        "light blue white whale",
-        "squeezed between books",
-        "aeneid",
-        "rousseau",
-        "hq"
-      ]
-    },
-    {
-      "file": "amor_kline_windowsill.jpg",
-      "place": "Kline Biology Tower",
-      "tags": [
-        "pink purple striped whale",
-        "windowsill",
-        "snowy landscape",
-        "kline"
-      ]
-    },
-    {
-      "file": "venus_glc_doorhandle.jpg",
-      "place": "Good Life Center",
-      "tags": [
-        "pink whale",
-        "door handle",
-        "window",
-        "snowy street",
-        "glc"
-      ]
-    },
-    {
-      "file": "mystic_dunham_racecar.jpg",
-      "place": "Dunham Laboratory",
-      "tags": [
-        "light blue white whale",
-        "yale formula race car",
-        "dunham lab"
-      ]
-    },
-    {
-      "file": "virginia_branford_snow.jpg",
-      "place": "Branford College",
-      "tags": [
-        "dark red whale",
-        "snow covered planter",
-        "stone wall",
-        "outside branford"
-      ]
-    },
-    {
-      "file": "storm_becton_bollard.jpg",
-      "place": "Becton Center",
-      "tags": [
-        "multicolor whale",
-        "gray bollard",
-        "behind becton"
-      ]
-    },
-    {
-      "file": "pearl_sterling_music_library.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "pink white whale",
-        "shelf",
-        "lorgano journal",
-        "bound volumes room 4",
-        "sterling music library"
-      ]
-    },
-    {
-      "file": "elizabeth_pwg_court.jpg",
-      "place": "Payne Whitney Gymnasium",
-      "tags": [
-        "red whale",
-        "purple flower",
-        "wooden railing",
-        "competition basketball court",
-        "section 206",
-        "pwg"
-      ]
-    },
-    {
-      "file": "scooby_bass_study_room.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "brown whale",
-        "blue collar",
-        "private study room",
-        "desk overhead light",
-        "outlet",
-        "wooden desk nook"
-      ]
-    },
-    {
-      "file": "coco_kroon_ledge.jpg",
-      "place": "Kroon Hall",
-      "tags": [
-        "brown whale",
-        "stone ledge",
-        "bike racks",
-        "trees",
-        "by kroon hall"
-      ]
-    },
-    {
-      "file": "serena_berkeley_wall.jpg",
-      "place": "Berkeley College",
-      "tags": [
-        "red whale",
-        "gold squiggles",
-        "stone wall corner",
-        "berkeley hoc house"
-      ]
-    },
-    {
-      "file": "violet_schwarzman_2nd_floor.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "purple whale",
-        "wooden ledge",
-        "doorstop",
-        "schwarzman 2nd floor"
-      ]
-    },
-    {
-      "file": "mystic_dunham_outside.jpg",
-      "place": "Dunham Laboratory",
-      "tags": [
-        "sparkly blue whale",
-        "metal railing",
-        "concrete stairs",
-        "outside dunham lab"
-      ]
-    },
-    {
-      "file": "daphne_admissions_tree.jpg",
-      "place": "Yale Admissions Office",
-      "tags": [
-        "tiny purple whale",
-        "orange bow",
-        "tree hollow",
-        "snow",
-        "behind admissions office"
-      ]
-    },
-    {
-      "file": "shaggy_tsai_snow.jpg",
-      "place": "Tsai CITY",
-      "tags": [
-        "green whale",
-        "ledge",
-        "snowy slope",
-        "by tsai city"
-      ]
-    },
-    {
-      "file": "fred_steep_table.jpg",
-      "place": "Steep Cafe",
-      "tags": [
-        "white blue whale",
-        "orange bow",
-        "wooden table",
-        "window",
-        "snowy courtyard",
-        "steep cafe"
-      ]
-    },
-    {
-      "file": "velma_lc_ledge.jpg",
-      "place": "Linsly-Chittenden Hall",
-      "tags": [
-        "orange whale",
-        "glasses",
-        "wooden ledge",
-        "lc"
-      ]
-    },
-    {
-      "file": "glinda_pwg_door.jpg",
-      "place": "Payne Whitney Gymnasium",
-      "tags": [
-        "small pink green whale",
-        "iron door handle",
-        "wooden door",
-        "outside payne whitney"
-      ]
-    },
-    {
-      "file": "harmony_sss_wall.jpg",
-      "place": "Sheffield-Sterling-Strathcona Hall",
-      "tags": [
-        "purple whale",
-        "stone ledge",
-        "stone wall",
-        "vent",
-        "behind sss"
-      ]
-    },
-    {
-      "file": "leonardo_woodbridge_post.jpg",
-      "place": "Woodbridge Hall",
-      "tags": [
-        "green orange whale",
-        "gray post",
-        "bush",
-        "stone building",
-        "behind woodbridge hall"
-      ]
-    },
-    {
-      "file": "snowman_trio_yale_farm.jpg",
-      "place": "Yale Farm",
-      "tags": [
-        "three white snowman whales",
-        "stacked",
-        "greenhouse",
-        "yale farm"
-      ]
-    },
-    {
-      "file": "crystal_commons_table.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "light blue whale",
-        "wooden table",
-        "outside commons"
-      ]
-    },
-    {
-      "file": "whale_ornaments_hillhouse_bridge.jpg",
-      "place": "Bridge on Hillhouse Ave",
-      "tags": [
-        "three small whales",
-        "yellow teal purple",
-        "stone ledge",
-        "under bridge on hillhouse"
-      ]
-    },
-    {
-      "file": "present_whales_beinecke_plaza.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "three whales",
-        "purple red blue",
-        "ribbon bows",
-        "stone ledge",
-        "beinecke plaza"
-      ]
-    },
-    {
-      "file": "chip_chill_frost_hillhouse.jpg",
-      "place": "27 Hillhouse Ave",
-      "tags": [
-        "three glow in the dark whales",
-        "hanging from string",
-        "tree branch",
-        "behind 27 hillhouse ave"
-      ]
-    },
-    {
-      "file": "patricia_sterling_stacks_desk.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "blue white whale",
-        "wooden desk",
-        "stack of old books",
-        "dark window",
-        "stacks desk - user believes, unconfirmed"
-      ]
-    },
-    {
-      "file": "nicholas_beinecke_table.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "blue whale",
-        "red santa hat",
-        "red perforated metal table",
-        "night",
-        "beinecke - user placed, not certain"
-      ]
-    },
-    {
-      "file": "rudolph_dwight_fence.jpg",
-      "place": "Dwight Hall",
-      "tags": [
-        "beige reindeer whale",
-        "brown antlers",
-        "red nose",
-        "stone ledge",
-        "black iron fence",
-        "near dwight hall"
-      ]
-    },
-    {
-      "file": "drumstick_elm_dish_drop.jpg",
-      "place": "The Elm",
-      "tags": [
-        "brown turkey whale",
-        "glowing white ledge",
-        "dark hallway",
-        "elm dish drop"
-      ]
-    },
-    {
-      "file": "eli_pwg_trophy_case.jpg",
-      "place": "Payne Whitney Gymnasium",
-      "tags": [
-        "dark blue whale",
-        "white Y",
-        "trophy case",
-        "yale basketball jersey",
-        "basketball memorabilia",
-        "pwg - user placed, not certain"
-      ]
-    },
-    {
-      "file": "cherry_garcia_branford_ivy.jpg",
-      "place": "Branford College",
-      "tags": [
-        "pink whale",
-        "red cherries",
-        "ivy leaves",
-        "ground",
-        "branford - user placed per bells hint, not certain"
-      ]
-    },
-    {
-      "file": "sunny_silliman_swing.jpg",
-      "place": "Silliman College",
-      "tags": [
-        "yellow whale",
-        "brown cap",
-        "wooden rope swing",
-        "red brick building",
-        "adirondack chairs",
-        "silliman swing - user placed, not certain"
-      ]
-    },
-    {
-      "file": "josephine_rosenkranz_inside.jpg",
-      "place": "Rosenkranz Hall",
-      "tags": [
-        "gray blue whale",
-        "cream scarf",
-        "wooden table",
-        "tall windows",
-        "pink chairs outside",
-        "rosenkranz inside - user placed, not certain"
-      ]
-    },
-    {
-      "file": "winkles_beinecke_tower.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "dark green whale",
-        "yarn scrap top",
-        "black table",
-        "glass book tower",
-        "marble grid wall",
-        "inside beinecke - glass book tower confirms"
-      ]
-    },
-    {
-      "file": "sprinkles_sterling_music_library.jpg",
-      "place": "Sterling Memorial Library",
-      "tags": [
-        "multicolored confetti whale",
-        "wooden ledge",
-        "grid windows",
-        "wood paneling",
-        "metal railing",
-        "sterling music library 2nd floor - user placed, not certain"
-      ]
-    },
-    {
-      "file": "lola_iss_bench.jpg",
-      "place": "Yale International Security Studies",
-      "tags": [
-        "lavender whale",
-        "wooden bench",
-        "hedges",
-        "garden path",
-        "harkness tower in distance",
-        "iss - user placed"
-      ]
-    },
-    {
-      "file": "lucy_pwg_walk.jpg",
-      "place": "Payne Whitney Gymnasium",
-      "tags": [
-        "blue white whale",
-        "night",
-        "harkness tower in background",
-        "trees",
-        "street",
-        "outside pwg, walk between stiles and morse - user placed, not certain",
-        "nov 2024 lucy - not the feb 2026 lc lucy"
-      ]
-    },
-    {
-      "file": "caspar_grove_cemetery_bench.jpg",
-      "place": "Grove Street Cemetery",
-      "tags": [
-        "white ghost whale",
-        "wooden bench",
-        "iron armrests",
-        "fallen leaves",
-        "gravestones behind",
-        "cemetery - user guessed, not certain"
-      ]
-    },
-    {
-      "file": "tango_gheav_plant.jpg",
-      "place": "Good Nature Market",
-      "tags": [
-        "multicolored confetti whale",
-        "blue plant pot",
-        "fruit",
-        "apples bananas oranges",
-        "store shelves",
-        "gheav - user placed, not certain"
-      ]
-    },
-    {
-      "file": "tina_yale_bookstore_mythology.jpg",
-      "place": "Yale Bookstore",
-      "tags": [
-        "small white whale",
-        "mythology section",
-        "bookshelf",
-        "korean myths book",
-        "yale bookstore - user placed, not certain",
-        "oct 2024 tina - not the dec 2025 wlh tina"
-      ]
-    },
-    {
-      "file": "francine_bass_shelf.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "large blue white fluffy whale",
-        "black metal bookshelf",
-        "old books",
-        "library label",
-        "bass - user placed, comments confirm"
-      ]
-    },
-    {
-      "file": "jack_rosenkranz_pink_table.jpg",
-      "place": "Rosenkranz Hall",
-      "tags": [
-        "orange jack-o-lantern whale",
-        "pink perforated table",
-        "modern building",
-        "walkway",
-        "rosenkranz - user placed, pink table matches"
-      ]
-    },
-    {
-      "file": "wobble_woolsey_steps.jpg",
-      "place": "Woolsey Hall",
-      "tags": [
-        "blue white whale",
-        "stone ledge",
-        "street",
-        "trees",
-        "bike",
-        "stone building across street",
-        "woolsey steps facing glc silliman - user guessed, not certain"
-      ]
-    },
-    {
-      "file": "gene_cross_campus_table.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "blue gray whale",
-        "red perforated table",
-        "grassy quad",
-        "path",
-        "trees",
-        "cross campus - user guessed, not certain"
-      ]
-    },
-    {
-      "file": "fiona_elm_counter.jpg",
-      "place": "The Elm",
-      "tags": [
-        "small purple whale",
-        "gray green bow",
-        "long table",
-        "dining hall",
-        "warm lights",
-        "the elm - user placed, not certain"
-      ]
-    },
-    {
-      "file": "mira_beinecke_plaza.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "pink watermelon whale",
-        "green rind",
-        "stone ledge",
-        "large stone cylinders",
-        "beinecke plaza - user placed, large cylinders",
-        "oct 2024 mira - not the apr 2025 steep mira"
-      ]
-    },
-    {
-      "file": "timmy_bass_upper_level.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "hamburger whale",
-        "stone ledge",
-        "brick columns",
-        "wood paneling",
-        "students studying",
-        "bass upper level - user placed, not certain",
-        "oct 2024 timmy - not the sep 2024 timmy"
-      ]
-    },
-    {
-      "file": "galen_davenport_tower.jpg",
-      "place": "Davenport College",
-      "tags": [
-        "blue whale",
-        "stone ledge",
-        "red brick tower",
-        "white cupola",
-        "clock",
-        "davenport - user placed, tower matches whoker photo"
-      ]
-    },
-    {
-      "file": "lilo_hq_entrance.jpg",
-      "place": "Humanities Quadrangle",
-      "tags": [
-        "purple whale",
-        "stone ledge",
-        "ornate stone arches",
-        "orange doors",
-        "ornamental grasses",
-        "hq main entrance - user placed, not certain"
-      ]
-    },
-    {
-      "file": "fern_steep_canopy.jpg",
-      "place": "Steep Cafe",
-      "tags": [
-        "green whale",
-        "modern glass building",
-        "brown grid canopy",
-        "students inside",
-        "steep - user placed, not certain",
-        "oct 2024 fern - not the sep 2026 fern"
-      ]
-    },
-    {
-      "file": "cleo_beinecke_wall.jpg",
-      "place": "Beinecke Rare Book & Manuscript Library",
-      "tags": [
-        "rusty orange whale",
-        "stone wall",
-        "marble grid facade",
-        "beinecke - user placed, marble grid facade"
-      ]
-    },
-    {
-      "file": "gus_cross_campus_stairs.jpg",
-      "place": "Cross Campus",
-      "tags": [
-        "orange pumpkin whale",
-        "stone ledge",
-        "stone gothic building",
-        "sterling in background",
-        "cross campus above bass stairwells - user placed, not certain"
-      ]
-    },
-    {
-      "file": "marley_pwg_pool.jpg",
-      "place": "Payne Whitney Gymnasium",
-      "tags": [
-        "dark brown whale",
-        "swimming pool",
-        "lanes",
-        "spectator seating",
-        "pwg pool viewing - user placed, not certain"
-      ]
-    },
-    {
-      "file": "timmy_starr_reading_room.jpg",
-      "place": "Starr Reading Room",
-      "tags": [
-        "dark blue whale",
-        "wooden desk",
-        "arched windows",
-        "chandeliers",
-        "bookshelves",
-        "starr - user placed, could be elsewhere in sterling, not certain",
-        "sep 2024 timmy - not the oct 2024 bass timmy"
-      ]
-    },
-    {
-      "file": "eden_tsai_city.jpg",
-      "place": "Tsai CITY",
-      "tags": [
-        "light blue whale",
-        "wooden table",
-        "mustard yellow lounge chair",
-        "window",
-        "stone building outside",
-        "tsai city - user placed, becton visible behind"
-      ]
-    },
-    {
-      "file": "penelope_branford_courtyard.jpg",
-      "place": "Branford College",
-      "tags": [
-        "blue white whale",
-        "round wooden table",
-        "courtyard",
-        "trees",
-        "grass",
-        "harkness tower",
-        "branford - user placed, harkness tower behind"
-      ]
-    },
-    {
-      "file": "luca_commons_hall.jpg",
-      "place": "Commons Dining Hall",
-      "tags": [
-        "light blue gray whale",
-        "wooden ledge",
-        "grand dining hall",
-        "golden arch",
-        "long tables",
-        "commons - user placed"
-      ]
-    },
-    {
-      "file": "ruby_ingalls_grass.jpg",
-      "place": "Ingalls Rink",
-      "tags": [
-        "teal blue whale",
-        "grass",
-        "ingalls rink curved roof",
-        "spire",
-        "ingalls - user placed, rink in back"
-      ]
-    },
-    {
-      "file": "lucy_lc_wood_corner.jpg",
-      "place": "Linsly-Chittenden Hall",
-      "tags": [
-        "pink whale",
-        "wood corner",
-        "wood paneling",
-        "feb 2026 lucy - not the nov 2024 pwg lucy"
-      ]
-    },
-    {
-      "file": "rosie_malone_windowsill.jpg",
-      "place": "Malone Engineering Center",
-      "tags": [
-        "pink whale",
-        "pink bow",
-        "black windowsill",
-        "stair railing"
-      ]
-    },
-    {
-      "file": "cedar_pierson_herald.jpg",
-      "place": "Pierson College",
-      "tags": [
-        "whale hidden behind yale herald",
-        "dark wood surface",
-        "weak - whale barely visible"
-      ]
-    },
-    {
-      "file": "dolly_bass_puzzle.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "black orca whale",
-        "jigsaw puzzle",
-        "puzzle sign",
-        "red brick wall",
-        "bass - user placed, red interior brick, not certain"
-      ]
-    },
-    {
-      "file": "bass_brick_columns.jpg",
-      "place": "Bass Library",
-      "tags": [
-        "brick columns",
-        "scanner station",
-        "wood cabinetry",
-        "octagonal study desks",
-        "bass reading room"
-      ]
-    }
-  ]
+ "photos": [
+  {
+   "file": "sterling_sunset_cross_campus.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "tower",
+    "gothic",
+    "sunset",
+    "lawn",
+    "cross campus"
+   ]
+  },
+  {
+   "file": "je_courtyard_friends.jpg",
+   "place": "Jonathan Edwards College",
+   "tags": [
+    "courtyard",
+    "lawn",
+    "benches",
+    "brick",
+    "table"
+   ]
+  },
+  {
+   "file": "cross_campus_distant_sterling.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "lawn",
+    "trees",
+    "path",
+    "distant tower",
+    "dusk"
+   ]
+  },
+  {
+   "file": "sss_tower_rainbow.jpg",
+   "place": "Sheffield-Sterling-Strathcona Hall",
+   "tags": [
+    "tower",
+    "gothic",
+    "rainbow",
+    "street",
+    "sunset"
+   ]
+  },
+  {
+   "file": "woolsey_grove_street.jpg",
+   "place": "Woolsey Hall",
+   "tags": [
+    "street",
+    "grove street",
+    "sunset",
+    "stone building"
+   ]
+  },
+  {
+   "file": "je_courtyard_wide.jpg",
+   "place": "Jonathan Edwards College",
+   "tags": [
+    "courtyard",
+    "lawn",
+    "benches",
+    "flower beds",
+    "brick"
+   ]
+  },
+  {
+   "file": "je_garden_sculpture.jpg",
+   "place": "Jonathan Edwards College",
+   "tags": [
+    "garden",
+    "sculpture",
+    "gate",
+    "brick"
+   ]
+  },
+  {
+   "file": "haas_arts_library_orange_carpet.jpg",
+   "place": "Robert B. Haas Family Arts Library",
+   "tags": [
+    "library",
+    "orange carpet",
+    "red floor",
+    "periodicals",
+    "concrete",
+    "bookshelves"
+   ]
+  },
+  {
+   "file": "pierson_college_courtyard.jpg",
+   "place": "Pierson College",
+   "tags": [
+    "courtyard",
+    "lawn",
+    "adirondack chairs",
+    "brick",
+    "trees"
+   ]
+  },
+  {
+   "file": "commons_dining_hall.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "dining hall",
+    "long tables",
+    "chandeliers",
+    "wooden beams",
+    "arched ceiling"
+   ]
+  },
+  {
+   "file": "trumbull_college_courtyard.jpg",
+   "place": "Trumbull College",
+   "tags": [
+    "courtyard",
+    "hammocks",
+    "lawn",
+    "red chairs",
+    "sterling tower in background",
+    "stone archway"
+   ]
+  },
+  {
+   "file": "sterling_stacks.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "stacks",
+    "bookshelves",
+    "call numbers",
+    "book cart",
+    "fluorescent lights"
+   ]
+  },
+  {
+   "file": "sterling_main_corridor.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "main corridor",
+    "entrance hall",
+    "coffered ceiling",
+    "striped columns",
+    "gothic arches",
+    "mural"
+   ]
+  },
+  {
+   "file": "silliman_college_courtyard.jpg",
+   "place": "Silliman College",
+   "tags": [
+    "courtyard",
+    "lawn",
+    "volleyball",
+    "red brick",
+    "cupola",
+    "spire in background"
+   ]
+  },
+  {
+   "file": "sss_lecture_hall_114.jpg",
+   "place": "Sheffield-Sterling-Strathcona Hall",
+   "tags": [
+    "lecture hall",
+    "114",
+    "stage",
+    "blackboard",
+    "painted ceiling",
+    "wood paneling",
+    "red curtains"
+   ]
+  },
+  {
+   "file": "branford_courtyard_lawn.jpg",
+   "place": "Branford College",
+   "tags": [
+    "courtyard",
+    "lawn",
+    "stone building",
+    "gables",
+    "adirondack chair",
+    "blue sky"
+   ]
+  },
+  {
+   "file": "branford_courtyard_tower.jpg",
+   "place": "Branford College",
+   "tags": [
+    "courtyard",
+    "lawn",
+    "trees",
+    "tower in background",
+    "benches",
+    "stone building"
+   ]
+  },
+  {
+   "file": "branford_courtyard_harkness.jpg",
+   "place": "Branford College",
+   "tags": [
+    "courtyard",
+    "lawn",
+    "harkness tower",
+    "trees",
+    "stone building"
+   ]
+  },
+  {
+   "file": "beinecke_interior_book_tower.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "glass book tower",
+    "rare books",
+    "marble",
+    "interior",
+    "bookshelves"
+   ]
+  },
+  {
+   "file": "beinecke_exterior_plaza.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "exterior",
+    "marble grid",
+    "plaza",
+    "dusk",
+    "outdoor tables"
+   ]
+  },
+  {
+   "file": "woolsey_schwarzman_plaza.jpg",
+   "place": "Woolsey Hall",
+   "tags": [
+    "schwarzman center",
+    "plaza",
+    "dome",
+    "columns",
+    "flagpole",
+    "dusk"
+   ]
+  },
+  {
+   "file": "old_campus_statue.jpg",
+   "place": "Old Campus",
+   "tags": [
+    "statue",
+    "autumn",
+    "fallen leaves",
+    "pumpkin on statue",
+    "pedestal"
+   ]
+  },
+  {
+   "file": "ingalls_rink_interior_stands.jpg",
+   "place": "Ingalls Rink",
+   "tags": [
+    "ice rink",
+    "american flag",
+    "championship banners",
+    "scoreboard",
+    "wooden bleachers",
+    "arched roof"
+   ]
+  },
+  {
+   "file": "ingalls_rink_interior_scoreboard.jpg",
+   "place": "Ingalls Rink",
+   "tags": [
+    "ice rink",
+    "american flag",
+    "scoreboard",
+    "netting",
+    "banners"
+   ]
+  },
+  {
+   "file": "ingalls_rink_ncaa_trophy.jpg",
+   "place": "Ingalls Rink",
+   "tags": [
+    "ncaa trophy",
+    "2013",
+    "national champion",
+    "ice hockey",
+    "display case"
+   ]
+  },
+  {
+   "file": "ingalls_rink_broomball.jpg",
+   "place": "Ingalls Rink",
+   "tags": [
+    "ice rink",
+    "broomball",
+    "players",
+    "helmets",
+    "yale shirts"
+   ]
+  },
+  {
+   "file": "elm_cafe_counter.jpg",
+   "place": "The Elm",
+   "tags": [
+    "cafe",
+    "counter",
+    "schwarzman center",
+    "woolsey hall"
+   ]
+  },
+  {
+   "file": "elm_dining_hall.jpg",
+   "place": "The Elm",
+   "tags": [
+    "dining hall",
+    "wooden arches",
+    "colorful chairs",
+    "schwarzman center",
+    "woolsey hall"
+   ]
+  },
+  {
+   "file": "arwa_coffee_counter.jpg",
+   "place": "Arwa Coffee",
+   "tags": [
+    "cafe counter",
+    "takeaway containers",
+    "napkin holder",
+    "arched neon sign"
+   ]
+  },
+  {
+   "file": "snow_rosenkranz_tables.jpg",
+   "place": "Rosenkranz Hall",
+   "tags": [
+    "night flash",
+    "red perforated metal tables",
+    "red mesh chairs",
+    "lamppost",
+    "hedge"
+   ]
+  },
+  {
+   "file": "purple_fenway_crates.jpg",
+   "place": "Fenway Park",
+   "tags": [
+    "red plastic crates",
+    "FANTINI crates",
+    "stadium service area"
+   ]
+  },
+  {
+   "file": "pumpkin_pie_union_league.jpg",
+   "place": "Union League Cafe",
+   "tags": [
+    "brick walkway",
+    "stone steps",
+    "stone ledge",
+    "planter"
+   ]
+  },
+  {
+   "file": "trumbully_courtyard_night.jpg",
+   "place": "Trumbull College",
+   "tags": [
+    "night",
+    "ivy groundcover",
+    "tree base",
+    "courtyard"
+   ]
+  },
+  {
+   "file": "antoinutte_branford_table.jpg",
+   "place": "Branford College",
+   "tags": [
+    "wooden table",
+    "ornate iron gate",
+    "courtyard",
+    "autumn leaves"
+   ]
+  },
+  {
+   "file": "pauli_murray_dining.jpg",
+   "place": "Pauli Murray College",
+   "tags": [
+    "wood paneling",
+    "interior",
+    "dining hall"
+   ]
+  },
+  {
+   "file": "posy_morse_rain.jpg",
+   "place": "Morse College",
+   "tags": [
+    "night",
+    "rain",
+    "wet pavement",
+    "railing"
+   ]
+  },
+  {
+   "file": "spiderwhale_hq_sanitizer.jpg",
+   "place": "Humanities Quadrangle",
+   "tags": [
+    "hand sanitizer station",
+    "Clean your hands sign",
+    "pug poster"
+   ]
+  },
+  {
+   "file": "maeve_saybrook_pumpkin.jpg",
+   "place": "Saybrook College",
+   "tags": [
+    "carved pumpkin",
+    "candles",
+    "stone wall"
+   ]
+  },
+  {
+   "file": "dot_old_campus_tree.jpg",
+   "place": "Old Campus",
+   "tags": [
+    "tree base",
+    "leaf litter",
+    "lawn"
+   ]
+  },
+  {
+   "file": "pierre_sun_pierson_post.jpg",
+   "place": "Pierson College",
+   "tags": [
+    "granite post",
+    "brick wall",
+    "cobblestones"
+   ]
+  },
+  {
+   "file": "posy_morse_ledge.jpg",
+   "place": "Morse College",
+   "tags": [
+    "night",
+    "rain",
+    "wet stone ledge",
+    "string lights",
+    "patio"
+   ]
+  },
+  {
+   "file": "grace_hopper_connect4.jpg",
+   "place": "Grace Hopper College",
+   "tags": [
+    "giant Connect Four",
+    "lawn",
+    "outdoor game"
+   ]
+  },
+  {
+   "file": "hattie_old_campus_post.jpg",
+   "place": "Old Campus",
+   "tags": [
+    "wooden post",
+    "top hat",
+    "name tag"
+   ]
+  },
+  {
+   "file": "ababa_je_ledge.jpg",
+   "place": "Jonathan Edwards College",
+   "tags": [
+    "stone ledge",
+    "window",
+    "greenery"
+   ]
+  },
+  {
+   "file": "dolly_elm_corner.jpg",
+   "place": "The Elm",
+   "tags": [
+    "tiled corner",
+    "wood paneling",
+    "cafe interior"
+   ]
+  },
+  {
+   "file": "gatsby_pierson_dining.jpg",
+   "place": "Pierson College",
+   "tags": [
+    "dining hall interior",
+    "gold bow",
+    "pearl necklace",
+    "candle",
+    "dark wood floor"
+   ]
+  },
+  {
+   "file": "fern_mcclellan_wall.jpg",
+   "place": "McClellan Hall",
+   "tags": [
+    "brick wall base",
+    "stone ledge",
+    "mulch bed",
+    "fluffy whale"
+   ]
+  },
+  {
+   "file": "tomas_woolsey_fence.jpg",
+   "place": "Woolsey Hall",
+   "tags": [
+    "tomato whale",
+    "iron fence",
+    "mulch bed",
+    "ferns"
+   ]
+  },
+  {
+   "file": "blondie_rosenfeld_bench.jpg",
+   "place": "Rosenfeld Hall",
+   "tags": [
+    "night",
+    "wooden bench",
+    "fluffy blonde whale",
+    "blue light"
+   ]
+  },
+  {
+   "file": "passion_broadway_island_tree.jpg",
+   "place": "Broadway Island",
+   "tags": [
+    "tree fork",
+    "maroon whale",
+    "park island"
+   ]
+  },
+  {
+   "file": "hoop_menacc_ledge.jpg",
+   "place": "Middle Eastern and North African Cultural Community",
+   "tags": [
+    "brick building",
+    "stone ledge",
+    "tiny orange whale"
+   ]
+  },
+  {
+   "file": "claire_stiles_gate.jpg",
+   "place": "Ezra Stiles College",
+   "tags": [
+    "pink whale",
+    "stone ledge",
+    "iron gate"
+   ]
+  },
+  {
+   "file": "four_seasons_ingalls_collage.jpg",
+   "place": "Ingalls Rink",
+   "tags": [
+    "four seasons collage",
+    "Ingalls Rink roof",
+    "Spring Summer Autumn Winter"
+   ]
+  },
+  {
+   "file": "candee_old_campus_bench.jpg",
+   "place": "Old Campus",
+   "tags": [
+    "night",
+    "wooden bench",
+    "stone pavers",
+    "multicolored whale"
+   ]
+  },
+  {
+   "file": "rosamund_cross_campus_steps.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "pink whale",
+    "flower hat",
+    "stone steps",
+    "evergreen",
+    "pine needles"
+   ]
+  },
+  {
+   "file": "humphrey_silliman_ivy.jpg",
+   "place": "Silliman College",
+   "tags": [
+    "gray whale",
+    "ivy",
+    "brick wall",
+    "tree branches"
+   ]
+  },
+  {
+   "file": "bianca_pierson_azaleas.jpg",
+   "place": "Pierson College",
+   "tags": [
+    "azalea flowers",
+    "dense foliage",
+    "whale barely visible"
+   ]
+  },
+  {
+   "file": "salvia_graduate_restaurant.jpg",
+   "place": "The Graduate New Haven",
+   "tags": [
+    "restaurant interior",
+    "Delft tiles",
+    "chandelier",
+    "chef hat",
+    "dark wood counter"
+   ]
+  },
+  {
+   "file": "hyacinth_franklin_pansies.jpg",
+   "place": "Franklin College",
+   "tags": [
+    "pansies",
+    "flower pot",
+    "matching flowers",
+    "brick wall"
+   ]
+  },
+  {
+   "file": "whistie_sterling_stacks.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "stacks",
+    "window",
+    "note card",
+    "tiled wall",
+    "dark purple whale"
+   ]
+  },
+  {
+   "file": "mr_sunshine_bingham_basement.jpg",
+   "place": "Bingham Hall",
+   "tags": [
+    "basement hallway",
+    "mesh bench",
+    "yellow whale",
+    "tiled floor",
+    "cardboard boxes"
+   ]
+  },
+  {
+   "file": "birdie_havenly_counter.jpg",
+   "place": "Havenly",
+   "tags": [
+    "Middle Eastern cafe",
+    "wooden counter",
+    "lantern",
+    "Arabic sign",
+    "baklava poster",
+    "red stools"
+   ]
+  },
+  {
+   "file": "cherry_arethusa_newhaven.jpg",
+   "place": "Arethusa Farm Dairy — New Haven",
+   "tags": [
+    "ice cream shop window",
+    "Arethusa sign",
+    "wrought iron gate",
+    "milk can",
+    "patio poster"
+   ]
+  },
+  {
+   "file": "goldie_afroam_brick_corner.jpg",
+   "place": "Afro-American Cultural Center",
+   "tags": [
+    "brick corner",
+    "downspout",
+    "note card",
+    "golden hour"
+   ]
+  },
+  {
+   "file": "goldie_afroam_downspout.jpg",
+   "place": "Afro-American Cultural Center",
+   "tags": [
+    "brick corner",
+    "downspout",
+    "note card",
+    "golden sunlight"
+   ]
+  },
+  {
+   "file": "garrett_grey_matter_kohut.jpg",
+   "place": "Grey Matter Books",
+   "tags": [
+    "pumpkin whale",
+    "Kohut books",
+    "bookshelf"
+   ]
+  },
+  {
+   "file": "monet_merwins_door.jpg",
+   "place": "Merwin's Art Shop",
+   "tags": [
+    "light blue bird",
+    "dark bow",
+    "stone ledge",
+    "glass door",
+    "framed art"
+   ]
+  },
+  {
+   "file": "claudette_hopper_bench.jpg",
+   "place": "Grace Hopper College",
+   "tags": [
+    "white bunny",
+    "stone ledge",
+    "wooden bench",
+    "bicycles"
+   ]
+  },
+  {
+   "file": "daisy_luce_pink_table.jpg",
+   "place": "Luce Hall",
+   "tags": [
+    "yellow chick",
+    "pink perforated table",
+    "stone building",
+    "snow patches"
+   ]
+  },
+  {
+   "file": "bisou_sterling_front.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "night",
+    "stone ledge",
+    "arched window",
+    "red and white whale"
+   ]
+  },
+  {
+   "file": "iftar_dwight_basket.jpg",
+   "place": "Dwight Hall",
+   "tags": [
+    "indoor",
+    "woven basket",
+    "gray whale",
+    "dark"
+   ]
+  },
+  {
+   "file": "mei_erm_whiteboard.jpg",
+   "place": "ER&M Building",
+   "tags": [
+    "whiteboard",
+    "whiteboard tray",
+    "pink whale",
+    "marker tray"
+   ]
+  },
+  {
+   "file": "sam_sterling_stacks_window.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "stacks",
+    "window sill",
+    "tile wall",
+    "teal striped whale"
+   ]
+  },
+  {
+   "file": "drake_rosenkranz_table.jpg",
+   "place": "Rosenkranz Hall",
+   "tags": [
+    "indoor table",
+    "snowy window",
+    "tower view",
+    "striped whale"
+   ]
+  },
+  {
+   "file": "eloise_wlh_basement.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "basement",
+    "dark floor",
+    "pink and white whale"
+   ]
+  },
+  {
+   "file": "candy_schwarzman_gate.jpg",
+   "place": "Woolsey Hall",
+   "tags": [
+    "iron gate",
+    "terrazzo floor",
+    "white whale",
+    "interior"
+   ]
+  },
+  {
+   "file": "bozo_watson_scooter.jpg",
+   "place": "Watson Center",
+   "tags": [
+    "party hat",
+    "blue scooter",
+    "glass door"
+   ]
+  },
+  {
+   "file": "demogorgon_kline_carpet.jpg",
+   "place": "Kline Tower",
+   "tags": [
+    "demogorgon flower face",
+    "gray carpet",
+    "baseboard"
+   ]
+  },
+  {
+   "file": "sunset_sterling_fountain.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "stone drinking fountain",
+    "orange gradient whale"
+   ]
+  },
+  {
+   "file": "anzu_schwarzman_sign.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "yellow whale",
+    "green stem",
+    "blue sign",
+    "QR code"
+   ]
+  },
+  {
+   "file": "nana_pierson_snow.jpg",
+   "place": "Pierson College",
+   "tags": [
+    "snow",
+    "black railing",
+    "brick wall",
+    "tiny whale"
+   ]
+  },
+  {
+   "file": "tilly_gheav_snacks.jpg",
+   "place": "Good Nature Market",
+   "tags": [
+    "snack bags",
+    "Purps matcha bags",
+    "shelf",
+    "whale barely visible"
+   ]
+  },
+  {
+   "file": "freckles_kline_poster.jpg",
+   "place": "Kline Biology Tower",
+   "tags": [
+    "bulletin board",
+    "science poster",
+    "tangled cables",
+    "wooden shelf"
+   ]
+  },
+  {
+   "file": "neo_luce_snow.jpg",
+   "place": "Luce Hall",
+   "tags": [
+    "snow",
+    "stone wall",
+    "evergreen branches",
+    "whale half-buried"
+   ]
+  },
+  {
+   "file": "butter_phelps_radiator.jpg",
+   "place": "Phelps Hall",
+   "tags": [
+    "pale yellow whale",
+    "white ledge",
+    "peeling paint",
+    "corner"
+   ]
+  },
+  {
+   "file": "jillian_td_corner.jpg",
+   "place": "Timothy Dwight College",
+   "tags": [
+    "white paneled corner",
+    "note card",
+    "no whale visible"
+   ]
+  },
+  {
+   "file": "rapunzel_becton_statue.jpg",
+   "place": "Becton Center",
+   "tags": [
+    "purple and yellow whale",
+    "pink bow",
+    "bronze statue base"
+   ]
+  },
+  {
+   "file": "teagan_akw_doorstep.jpg",
+   "place": "Arthur K. Watson Hall",
+   "tags": [
+    "brownstone doorstep",
+    "white door",
+    "downspout",
+    "fallen leaves"
+   ]
+  },
+  {
+   "file": "hunter_wlh_stairwell.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "stairwell",
+    "black handrail",
+    "dark green whale",
+    "window"
+   ]
+  },
+  {
+   "file": "scarfy_marx_workstation.jpg",
+   "place": "Marx Library",
+   "tags": [
+    "financial workstation sign",
+    "library tables",
+    "green whale",
+    "brown scarf"
+   ]
+  },
+  {
+   "file": "wallace_schwarzman_presidents.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "presidents room doors",
+    "teal whale",
+    "polished floor"
+   ]
+  },
+  {
+   "file": "cotton_candy_dwight_ledge.jpg",
+   "place": "Dwight Hall",
+   "tags": [
+    "light blue whale",
+    "pink patches",
+    "stone ledge",
+    "dark stone wall"
+   ]
+  },
+  {
+   "file": "charcoal_hopper_coke.jpg",
+   "place": "Grace Hopper College",
+   "tags": [
+    "dark whale",
+    "red coca cola fridge",
+    "basement"
+   ]
+  },
+  {
+   "file": "sorbet_bass_green_wall.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "green wall",
+    "doorway",
+    "no whale visible"
+   ]
+  },
+  {
+   "file": "sorbet_bass_handrail.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "pink yellow whale",
+    "black stair handrail",
+    "stairwell"
+   ]
+  },
+  {
+   "file": "charlie_beinecke_interior.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "maroon whale",
+    "granite ledge",
+    "marble columns",
+    "lit windows"
+   ]
+  },
+  {
+   "file": "elihu_starr_bookshelf.jpg",
+   "place": "Starr Reading Room",
+   "tags": [
+    "old bookshelves",
+    "carved wood paneling",
+    "tiny whale behind books"
+   ]
+  },
+  {
+   "file": "jazzy_drama_wall.jpg",
+   "place": "Yale School of Drama",
+   "tags": [
+    "lavender whale",
+    "stone wall base",
+    "black box",
+    "leaves"
+   ]
+  },
+  {
+   "file": "rosebud_branford_door.jpg",
+   "place": "Branford College",
+   "tags": [
+    "pink whale",
+    "stone ledge",
+    "wooden door",
+    "brick"
+   ]
+  },
+  {
+   "file": "tina_wlh_bench.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "variegated yarn whale",
+    "weathered wooden bench",
+    "greenery"
+   ]
+  },
+  {
+   "file": "sparkles_hq_back_entrance.jpg",
+   "place": "Humanities Quadrangle",
+   "tags": [
+    "blue sparkly whale",
+    "stone ledge",
+    "black iron railing",
+    "ginkgo leaves"
+   ]
+  },
+  {
+   "file": "my_melody_berkeley_board.jpg",
+   "place": "Berkeley College",
+   "tags": [
+    "my melody whale",
+    "bulletin board",
+    "posters",
+    "dark interior"
+   ]
+  },
+  {
+   "file": "hello_kitty_law_entryway.jpg",
+   "place": "Yale Law School",
+   "tags": [
+    "hello kitty whale",
+    "stone entryway",
+    "carved doorframe"
+   ]
+  },
+  {
+   "file": "cetus_bass_astronomy.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "black whale",
+    "astronomy books",
+    "bass library label"
+   ]
+  },
+  {
+   "file": "pompompurin_davies_bench.jpg",
+   "place": "Davies Auditorium",
+   "tags": [
+    "yellow whale",
+    "terrazzo floor",
+    "wooden bench",
+    "concrete wall"
+   ]
+  },
+  {
+   "file": "wraith_272_elm_lobby.jpg",
+   "place": "272 Elm St",
+   "tags": [
+    "cream ghost whale",
+    "windowsill",
+    "glass door",
+    "brick pavement"
+   ]
+  },
+  {
+   "file": "skully_alexander_walk.jpg",
+   "place": "Yale Law School",
+   "tags": [
+    "skull whale",
+    "granite ledge",
+    "night",
+    "street lamps",
+    "white wall"
+   ]
+  },
+  {
+   "file": "tuxedo_sam_lc_door.jpg",
+   "place": "Linsly-Chittenden Hall",
+   "tags": [
+    "blue whale peeking",
+    "wooden door",
+    "terracotta tile floor"
+   ]
+  },
+  {
+   "file": "chococat_hq_corner.jpg",
+   "place": "Humanities Quadrangle",
+   "tags": [
+    "black whale in dark corner",
+    "marble ledge",
+    "terracotta tile"
+   ]
+  },
+  {
+   "file": "pumpkin_franklin_meter.jpg",
+   "place": "Franklin College",
+   "tags": [
+    "orange pumpkin whale",
+    "parking meter",
+    "street",
+    "parked cars"
+   ]
+  },
+  {
+   "file": "count_wacula_luce_wall.jpg",
+   "place": "Luce Hall",
+   "tags": [
+    "vampire whale",
+    "black and white",
+    "cream wall",
+    "stone tile floor"
+   ]
+  },
+  {
+   "file": "frankenstein_wlh_mail.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "green frankenstein whale",
+    "wooden mail cubbies",
+    "blue sticker"
+   ]
+  },
+  {
+   "file": "arachne_sterling_spiral.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "dark purple spider whale",
+    "stone newel post",
+    "spiral stairs to Bass",
+    "stone block wall"
+   ]
+  },
+  {
+   "file": "happy_beinecke_plaza.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "brown whale",
+    "granite ledge",
+    "iron fence",
+    "yew bush with red berries"
+   ]
+  },
+  {
+   "file": "candy_bass_bookshelf.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "pink whale",
+    "bookshelf",
+    "bass library label",
+    "selected stories"
+   ]
+  },
+  {
+   "file": "iris_hq_courtyard_tree.jpg",
+   "place": "Humanities Quadrangle",
+   "tags": [
+    "rainbow whale",
+    "tree trunk",
+    "night",
+    "hq courtyard"
+   ]
+  },
+  {
+   "file": "smeeski_je_bench.jpg",
+   "place": "Jonathan Edwards College",
+   "tags": [
+    "small green whale",
+    "wooden bench",
+    "night",
+    "stone wall"
+   ]
+  },
+  {
+   "file": "squiggles_schwarzman_quote.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "green jellyfish whale",
+    "railing",
+    "read the future by the past quote",
+    "lattice window"
+   ]
+  },
+  {
+   "file": "wiffy_schwarzman_stairwell.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "tiny white whale",
+    "stairwell corner",
+    "radiator",
+    "rubber floor mat"
+   ]
+  },
+  {
+   "file": "woris_philosophy_column.jpg",
+   "place": "Yale Philosophy Department",
+   "tags": [
+    "brown whale",
+    "yellow scarf",
+    "stone column base",
+    "brick paving"
+   ]
+  },
+  {
+   "file": "claudia_rosenkranz_plant.jpg",
+   "place": "Rosenkranz Hall",
+   "tags": [
+    "blue whale",
+    "yellow flower",
+    "potted plant",
+    "variegated leaves"
+   ]
+  },
+  {
+   "file": "egghead_beinecke_plaza.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "yellow egg whale",
+    "stone pillar base",
+    "granite pavement",
+    "beinecke plaza stone ground"
+   ]
+  },
+  {
+   "file": "whaleski_kline_brick.jpg",
+   "place": "Kline Biology Tower",
+   "tags": [
+    "small green whale",
+    "brown brick wall",
+    "black handrail",
+    "terrazzo floor"
+   ]
+  },
+  {
+   "file": "leif_yaa_ivy.jpg",
+   "place": "Yale Alumni Association",
+   "tags": [
+    "tiny yellow-green whale",
+    "dense ivy",
+    "stuck in leaves"
+   ]
+  },
+  {
+   "file": "peaches_arethusa_newhaven.jpg",
+   "place": "Arethusa Farm Dairy — New Haven",
+   "tags": [
+    "pink peach whale",
+    "a-frame sign",
+    "arethusa shopfront",
+    "green fence"
+   ]
+  },
+  {
+   "file": "zippy_bass_board.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "brown whale",
+    "bulletin board",
+    "matriculate poster",
+    "moth poster",
+    "whale 184"
+   ]
+  },
+  {
+   "file": "ms_maple_gryphons_fence.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "tiny red whale",
+    "ornate iron fence",
+    "ivy",
+    "outside gryphons"
+   ]
+  },
+  {
+   "file": "gramps_chaplains_freezer.jpg",
+   "place": "Chaplain's Office",
+   "tags": [
+    "gray whale",
+    "freezer",
+    "ice cream treats"
+   ]
+  },
+  {
+   "file": "agnes_bass_bookshelf.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "white whale",
+    "purple pompom",
+    "bookshelf",
+    "bass library label"
+   ]
+  },
+  {
+   "file": "princess_diana_ingalls_window.jpg",
+   "place": "Ingalls Rink",
+   "tags": [
+    "blue whale",
+    "yellow crown",
+    "wooden ledge",
+    "window reflection",
+    "harkness tower"
+   ]
+  },
+  {
+   "file": "froggy_davies_cinderblock.jpg",
+   "place": "Davies Auditorium",
+   "tags": [
+    "green frog whale",
+    "cinder block hole"
+   ]
+  },
+  {
+   "file": "deerdra_tsai_bollard.jpg",
+   "place": "Tsai CITY",
+   "tags": [
+    "brown deer whale",
+    "white bollard",
+    "grass",
+    "trees"
+   ]
+  },
+  {
+   "file": "whalosaurus_peabody_diorama.jpg",
+   "place": "Peabody Museum",
+   "tags": [
+    "tiny teal whale",
+    "dragonfly diorama",
+    "museum display case",
+    "yellow wall"
+   ]
+  },
+  {
+   "file": "iris_bingham_fence.jpg",
+   "place": "Bingham Hall",
+   "tags": [
+    "purple whale",
+    "stone ledge",
+    "twisted iron fence",
+    "pizza"
+   ]
+  },
+  {
+   "file": "snoopy_marsh_window.jpg",
+   "place": "Marsh Hall",
+   "tags": [
+    "white snoopy whale",
+    "windowsill",
+    "tree view",
+    "parking lot"
+   ]
+  },
+  {
+   "file": "woodstock_trumbull_sculpture.jpg",
+   "place": "Trumbull College",
+   "tags": [
+    "yellow bird whale",
+    "rusty metal sculpture",
+    "stone wall"
+   ]
+  },
+  {
+   "file": "norm_td_townhall.jpg",
+   "place": "Timothy Dwight College",
+   "tags": [
+    "dark green whale",
+    "stone ledge",
+    "note card",
+    "td town hall"
+   ]
+  },
+  {
+   "file": "sarah_kt_lobby.jpg",
+   "place": "Kline Biology Tower",
+   "tags": [
+    "tiny red whale",
+    "leather bench",
+    "brick column",
+    "terrazzo floor",
+    "glass doors"
+   ]
+  },
+  {
+   "file": "mr_winkles_scl_vending.jpg",
+   "place": "Sterling Chemistry Laboratory",
+   "tags": [
+    "gray whale",
+    "vending machine",
+    "cantaloupe reader",
+    "snacks"
+   ]
+  },
+  {
+   "file": "art_yuag_lockers.jpg",
+   "place": "Yale University Art Gallery",
+   "tags": [
+    "striped whale",
+    "water fountain",
+    "wooden locker wall",
+    "key tag 15"
+   ]
+  },
+  {
+   "file": "patchy_davies_statue.jpg",
+   "place": "Davies Auditorium",
+   "tags": [
+    "patchwork whale",
+    "bronze statue foot",
+    "black pedestal",
+    "speckled stone wall"
+   ]
+  },
+  {
+   "file": "willow_lc_gate.jpg",
+   "place": "Linsly-Chittenden Hall",
+   "tags": [
+    "tiny white whale",
+    "iron gate",
+    "red sandstone",
+    "behind lc"
+   ]
+  },
+  {
+   "file": "william_beinecke_plaza.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "blue striped whale",
+    "granite ledge",
+    "yew bushes",
+    "marble facade grid windows"
+   ]
+  },
+  {
+   "file": "wendy_hq_tableleg.jpg",
+   "place": "Humanities Quadrangle",
+   "tags": [
+    "purple whale",
+    "table leg",
+    "terrazzo floor",
+    "speckled wall",
+    "hide and seek"
+   ]
+  },
+  {
+   "file": "wilbur_yealth_ridges.jpg",
+   "place": "Yale Health",
+   "tags": [
+    "red whale",
+    "ridged brick wall",
+    "ledge",
+    "yealth"
+   ]
+  },
+  {
+   "file": "willa_bunny_birch_sss_bench.jpg",
+   "place": "Sheffield-Sterling-Strathcona Hall",
+   "tags": [
+    "two striped whales",
+    "stone bench",
+    "tree",
+    "pink petals",
+    "leaded windows",
+    "behind sss"
+   ]
+  },
+  {
+   "file": "clifford_je_yuag_wall.jpg",
+   "place": "Jonathan Edwards College",
+   "tags": [
+    "giant red whale",
+    "clifford",
+    "black door",
+    "brick wall",
+    "je yuag wall"
+   ]
+  },
+  {
+   "file": "lux_alma_ace_cross_campus.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "creators on bench",
+    "cindy steven maria",
+    "stone wall",
+    "quatrefoil windows",
+    "seniors farewell"
+   ]
+  },
+  {
+   "file": "daniel_wlh_117.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "dark blue whale",
+    "wooden desk",
+    "wlh 117",
+    "wood paneling"
+   ]
+  },
+  {
+   "file": "pina_watson_tree.jpg",
+   "place": "Watson Center",
+   "tags": [
+    "yellow pineapple whale",
+    "tree fork",
+    "lichen bark",
+    "behind watson"
+   ]
+  },
+  {
+   "file": "wren_davenport_corner.jpg",
+   "place": "Davenport College",
+   "tags": [
+    "tiny striped whale",
+    "stone ledge",
+    "red brick wall",
+    "corner"
+   ]
+  },
+  {
+   "file": "terra_rosenfeld_bush.jpg",
+   "place": "Rosenfeld Hall",
+   "tags": [
+    "earth globe whale",
+    "yew bush",
+    "blue green",
+    "earth day"
+   ]
+  },
+  {
+   "file": "sky_obt_grass.jpg",
+   "place": "Off-Broadway Theater",
+   "tags": [
+    "light blue whale",
+    "grass at night",
+    "dancers",
+    "obt"
+   ]
+  },
+  {
+   "file": "gwen_silliman_brick.jpg",
+   "place": "Silliman College",
+   "tags": [
+    "gray whale",
+    "pink belly",
+    "brick arch",
+    "silliman hoc"
+   ]
+  },
+  {
+   "file": "nova_franklin_bench.jpg",
+   "place": "Franklin College",
+   "tags": [
+    "purple whale",
+    "wooden bench at night",
+    "hedges",
+    "franklin murray bench"
+   ]
+  },
+  {
+   "file": "mellow_underground_stairs.jpg",
+   "place": "The Underground",
+   "tags": [
+    "yellow whale",
+    "granite wall corner",
+    "note card",
+    "underground stairs"
+   ]
+  },
+  {
+   "file": "flora_malone_windowsill.jpg",
+   "place": "Malone Engineering Center",
+   "tags": [
+    "blue whale",
+    "white flower",
+    "stone windowsill",
+    "behind malone"
+   ]
+  },
+  {
+   "file": "bdd_pwg_bazaar.jpg",
+   "place": "Payne Whitney Gymnasium",
+   "tags": [
+    "dark navy whale",
+    "white y",
+    "note card",
+    "pwg bazaar",
+    "pre-frosh"
+   ]
+  },
+  {
+   "file": "shweck_beinecke_plaza.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "green shrek whale",
+    "mulch",
+    "black stone",
+    "beinecke plaza"
+   ]
+  },
+  {
+   "file": "winions_trumbull_corner.jpg",
+   "place": "Trumbull College",
+   "tags": [
+    "three yellow minion whales",
+    "stone corner",
+    "stone wall",
+    "outside trumbull"
+   ]
+  },
+  {
+   "file": "joy_cross_campus_leaves.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "hot pink whale",
+    "pink bow",
+    "dry oak leaves",
+    "mossy ledge",
+    "mind over matter"
+   ]
+  },
+  {
+   "file": "hope_cross_campus_branch.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "purple whale",
+    "pink bow",
+    "hanging from branch",
+    "mind over matter"
+   ]
+  },
+  {
+   "file": "chappell_bass_books.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "pink whale",
+    "pink teal hat",
+    "on top of books",
+    "bass stacks"
+   ]
+  },
+  {
+   "file": "earendel_sterling_wood.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "speckled blue whale",
+    "carved wood paneling",
+    "pedestal",
+    "lonely star"
+   ]
+  },
+  {
+   "file": "zizi_toads_ivy.jpg",
+   "place": "Toad's Place",
+   "tags": [
+    "black white speckled whale",
+    "ivy leaves",
+    "metal grate",
+    "steps behind toads"
+   ]
+  },
+  {
+   "file": "beta_kline_window.jpg",
+   "place": "Kline Biology Tower",
+   "tags": [
+    "dusty pink whale",
+    "wooden table",
+    "window",
+    "brick building outside"
+   ]
+  },
+  {
+   "file": "wotoro_kline_table.jpg",
+   "place": "Kline Biology Tower",
+   "tags": [
+    "gray whale",
+    "green leaf",
+    "wooden table",
+    "note card",
+    "window"
+   ]
+  },
+  {
+   "file": "welphaba_saybrook_ledge.jpg",
+   "place": "Saybrook College",
+   "tags": [
+    "green witch whale",
+    "black witch hat",
+    "glasses",
+    "granite ledge",
+    "saybrook guest suite"
+   ]
+  },
+  {
+   "file": "whoker_davenport_disc.jpg",
+   "place": "Davenport College",
+   "tags": [
+    "purple green whale",
+    "red smile",
+    "disc golf basket",
+    "davenport tower",
+    "dport"
+   ]
+  },
+  {
+   "file": "daan_wlh_chair.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "blue whale",
+    "wooden slat chair",
+    "terracotta tile floor",
+    "wlh signature chairs"
+   ]
+  },
+  {
+   "file": "dirk_silliman_tree.jpg",
+   "place": "Silliman College",
+   "tags": [
+    "light blue whale",
+    "tree trunk hump",
+    "silliman courtyard"
+   ]
+  },
+  {
+   "file": "anouk_wlh_tiles.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "sparkly blue whale",
+    "terracotta tile",
+    "black bag",
+    "wlh"
+   ]
+  },
+  {
+   "file": "ada_cross_campus_ledge.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "variegated whale",
+    "stone ledge",
+    "bass entrance",
+    "cross campus"
+   ]
+  },
+  {
+   "file": "mira_steep_railing.jpg",
+   "place": "Steep Cafe",
+   "tags": [
+    "fuzzy pink whale",
+    "wooden railing",
+    "glass",
+    "steep"
+   ]
+  },
+  {
+   "file": "beatrix_marx_armchair.jpg",
+   "place": "Marx Library",
+   "tags": [
+    "purple pink whale",
+    "patterned armchair",
+    "note card",
+    "marx library"
+   ]
+  },
+  {
+   "file": "peaches_pierson_night.jpg",
+   "place": "Pierson College",
+   "tags": [
+    "orange peach whale",
+    "stone ledge at night",
+    "purple light",
+    "outside pierson"
+   ]
+  },
+  {
+   "file": "avocado_wlh_corner.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "dark avocado whale",
+    "wall corner",
+    "terracotta tile",
+    "wlh"
+   ]
+  },
+  {
+   "file": "kiwi_murray_bench.jpg",
+   "place": "Pauli Murray College",
+   "tags": [
+    "dark kiwi whale",
+    "wooden bench at night",
+    "murray"
+   ]
+  },
+  {
+   "file": "pedro_percy_peter_cross_campus.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "three green pea whales",
+    "pea pod",
+    "wooden bench armrest",
+    "cross campus"
+   ]
+  },
+  {
+   "file": "borris_ingalls_rink.jpg",
+   "place": "Ingalls Rink",
+   "tags": [
+    "blue gray shark whale",
+    "wooden ledge",
+    "ice rink",
+    "crowd",
+    "boola boola"
+   ]
+  },
+  {
+   "file": "toucan_hq_courtyard.jpg",
+   "place": "Humanities Quadrangle",
+   "tags": [
+    "rainbow striped whale",
+    "stone ledge",
+    "bare branches",
+    "hq courtyard"
+   ]
+  },
+  {
+   "file": "lavender_peabody_exterior.jpg",
+   "place": "Peabody Museum",
+   "tags": [
+    "purple pink gold whale",
+    "granite pavement",
+    "brown stone wall",
+    "outside peabody"
+   ]
+  },
+  {
+   "file": "christian_omni_couch.jpg",
+   "place": "Omni New Haven Hotel",
+   "tags": [
+    "tiny red whale",
+    "burlap pillow",
+    "dark green velvet couch",
+    "framed calligraphy",
+    "omni lobby"
+   ]
+  },
+  {
+   "file": "ivy_commons_rail.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "tiny blue whale",
+    "green bow",
+    "wooden handrail",
+    "marble wall",
+    "commons sign"
+   ]
+  },
+  {
+   "file": "candy_old_campus_statue.jpg",
+   "place": "Old Campus",
+   "tags": [
+    "blue whale",
+    "yellow flower",
+    "woolsey statue foot",
+    "old campus"
+   ]
+  },
+  {
+   "file": "clorox_malone_windowsill.jpg",
+   "place": "Malone Engineering Center",
+   "tags": [
+    "fuzzy pink whale",
+    "windowsill",
+    "snowy street",
+    "malone"
+   ]
+  },
+  {
+   "file": "scrub_whaley_lb_books.jpg",
+   "place": "Linonia and Brothers Room",
+   "tags": [
+    "fuzzy multicolor whale",
+    "bookshelf",
+    "l&b spine labels",
+    "linonia and brothers"
+   ]
+  },
+  {
+   "file": "windex_saybrook_sculpture.jpg",
+   "place": "Saybrook College",
+   "tags": [
+    "fluffy light blue whale",
+    "stone sculpture",
+    "saybrook courtyard",
+    "snow"
+   ]
+  },
+  {
+   "file": "febreeze_kline_window.jpg",
+   "place": "Kline Biology Tower",
+   "tags": [
+    "fuzzy purple whale",
+    "table by window",
+    "snowy plaza",
+    "kline"
+   ]
+  },
+  {
+   "file": "lysol_mason_lab.jpg",
+   "place": "Mason Laboratory",
+   "tags": [
+    "fluffy light blue whale",
+    "dark counter",
+    "metal railing",
+    "mason laboratory"
+   ]
+  },
+  {
+   "file": "rose_wlh_windowsill.jpg",
+   "place": "William L. Harkness Hall",
+   "tags": [
+    "pink whale",
+    "rose on head",
+    "note card #98",
+    "windowsill",
+    "wooden door frame",
+    "wlh"
+   ]
+  },
+  {
+   "file": "cupid_glc_carpet.jpg",
+   "place": "Good Life Center",
+   "tags": [
+    "pink whale",
+    "patterned carpet",
+    "wooden corner",
+    "glc",
+    "weak - carpet pattern only"
+   ]
+  },
+  {
+   "file": "peri_hq_bookshelf.jpg",
+   "place": "Humanities Quadrangle",
+   "tags": [
+    "light blue white whale",
+    "squeezed between books",
+    "aeneid",
+    "rousseau",
+    "hq"
+   ]
+  },
+  {
+   "file": "amor_kline_windowsill.jpg",
+   "place": "Kline Biology Tower",
+   "tags": [
+    "pink purple striped whale",
+    "windowsill",
+    "snowy landscape",
+    "kline"
+   ]
+  },
+  {
+   "file": "venus_glc_doorhandle.jpg",
+   "place": "Good Life Center",
+   "tags": [
+    "pink whale",
+    "door handle",
+    "window",
+    "snowy street",
+    "glc"
+   ]
+  },
+  {
+   "file": "mystic_dunham_racecar.jpg",
+   "place": "Dunham Laboratory",
+   "tags": [
+    "light blue white whale",
+    "yale formula race car",
+    "dunham lab"
+   ]
+  },
+  {
+   "file": "virginia_branford_snow.jpg",
+   "place": "Branford College",
+   "tags": [
+    "dark red whale",
+    "snow covered planter",
+    "stone wall",
+    "outside branford"
+   ]
+  },
+  {
+   "file": "storm_becton_bollard.jpg",
+   "place": "Becton Center",
+   "tags": [
+    "multicolor whale",
+    "gray bollard",
+    "behind becton"
+   ]
+  },
+  {
+   "file": "pearl_sterling_music_library.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "pink white whale",
+    "shelf",
+    "lorgano journal",
+    "bound volumes room 4",
+    "sterling music library"
+   ]
+  },
+  {
+   "file": "elizabeth_pwg_court.jpg",
+   "place": "Payne Whitney Gymnasium",
+   "tags": [
+    "red whale",
+    "purple flower",
+    "wooden railing",
+    "competition basketball court",
+    "section 206",
+    "pwg"
+   ]
+  },
+  {
+   "file": "scooby_bass_study_room.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "brown whale",
+    "blue collar",
+    "private study room",
+    "desk overhead light",
+    "outlet",
+    "wooden desk nook"
+   ]
+  },
+  {
+   "file": "coco_kroon_ledge.jpg",
+   "place": "Kroon Hall",
+   "tags": [
+    "brown whale",
+    "stone ledge",
+    "bike racks",
+    "trees",
+    "by kroon hall"
+   ]
+  },
+  {
+   "file": "serena_berkeley_wall.jpg",
+   "place": "Berkeley College",
+   "tags": [
+    "red whale",
+    "gold squiggles",
+    "stone wall corner",
+    "berkeley hoc house"
+   ]
+  },
+  {
+   "file": "violet_schwarzman_2nd_floor.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "purple whale",
+    "wooden ledge",
+    "doorstop",
+    "schwarzman 2nd floor"
+   ]
+  },
+  {
+   "file": "mystic_dunham_outside.jpg",
+   "place": "Dunham Laboratory",
+   "tags": [
+    "sparkly blue whale",
+    "metal railing",
+    "concrete stairs",
+    "outside dunham lab"
+   ]
+  },
+  {
+   "file": "daphne_admissions_tree.jpg",
+   "place": "Yale Admissions Office",
+   "tags": [
+    "tiny purple whale",
+    "orange bow",
+    "tree hollow",
+    "snow",
+    "behind admissions office"
+   ]
+  },
+  {
+   "file": "shaggy_tsai_snow.jpg",
+   "place": "Tsai CITY",
+   "tags": [
+    "green whale",
+    "ledge",
+    "snowy slope",
+    "by tsai city"
+   ]
+  },
+  {
+   "file": "fred_steep_table.jpg",
+   "place": "Steep Cafe",
+   "tags": [
+    "white blue whale",
+    "orange bow",
+    "wooden table",
+    "window",
+    "snowy courtyard",
+    "steep cafe"
+   ]
+  },
+  {
+   "file": "velma_lc_ledge.jpg",
+   "place": "Linsly-Chittenden Hall",
+   "tags": [
+    "orange whale",
+    "glasses",
+    "wooden ledge",
+    "lc"
+   ]
+  },
+  {
+   "file": "glinda_pwg_door.jpg",
+   "place": "Payne Whitney Gymnasium",
+   "tags": [
+    "small pink green whale",
+    "iron door handle",
+    "wooden door",
+    "outside payne whitney"
+   ]
+  },
+  {
+   "file": "harmony_sss_wall.jpg",
+   "place": "Sheffield-Sterling-Strathcona Hall",
+   "tags": [
+    "purple whale",
+    "stone ledge",
+    "stone wall",
+    "vent",
+    "behind sss"
+   ]
+  },
+  {
+   "file": "leonardo_woodbridge_post.jpg",
+   "place": "Woodbridge Hall",
+   "tags": [
+    "green orange whale",
+    "gray post",
+    "bush",
+    "stone building",
+    "behind woodbridge hall"
+   ]
+  },
+  {
+   "file": "snowman_trio_yale_farm.jpg",
+   "place": "Yale Farm",
+   "tags": [
+    "three white snowman whales",
+    "stacked",
+    "greenhouse",
+    "yale farm"
+   ]
+  },
+  {
+   "file": "crystal_commons_table.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "light blue whale",
+    "wooden table",
+    "outside commons"
+   ]
+  },
+  {
+   "file": "whale_ornaments_hillhouse_bridge.jpg",
+   "place": "Bridge on Hillhouse Ave",
+   "tags": [
+    "three small whales",
+    "yellow teal purple",
+    "stone ledge",
+    "under bridge on hillhouse"
+   ]
+  },
+  {
+   "file": "present_whales_beinecke_plaza.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "three whales",
+    "purple red blue",
+    "ribbon bows",
+    "stone ledge",
+    "beinecke plaza"
+   ]
+  },
+  {
+   "file": "chip_chill_frost_hillhouse.jpg",
+   "place": "27 Hillhouse Ave",
+   "tags": [
+    "three glow in the dark whales",
+    "hanging from string",
+    "tree branch",
+    "behind 27 hillhouse ave"
+   ]
+  },
+  {
+   "file": "patricia_sterling_stacks_desk.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "blue white whale",
+    "wooden desk",
+    "stack of old books",
+    "dark window",
+    "stacks desk - user believes, unconfirmed"
+   ]
+  },
+  {
+   "file": "nicholas_beinecke_table.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "blue whale",
+    "red santa hat",
+    "red perforated metal table",
+    "night",
+    "beinecke - user placed, not certain"
+   ]
+  },
+  {
+   "file": "rudolph_dwight_fence.jpg",
+   "place": "Dwight Hall",
+   "tags": [
+    "beige reindeer whale",
+    "brown antlers",
+    "red nose",
+    "stone ledge",
+    "black iron fence",
+    "near dwight hall"
+   ]
+  },
+  {
+   "file": "drumstick_elm_dish_drop.jpg",
+   "place": "The Elm",
+   "tags": [
+    "brown turkey whale",
+    "glowing white ledge",
+    "dark hallway",
+    "elm dish drop"
+   ]
+  },
+  {
+   "file": "eli_pwg_trophy_case.jpg",
+   "place": "Payne Whitney Gymnasium",
+   "tags": [
+    "dark blue whale",
+    "white Y",
+    "trophy case",
+    "yale basketball jersey",
+    "basketball memorabilia",
+    "pwg - user placed, not certain"
+   ]
+  },
+  {
+   "file": "cherry_garcia_branford_ivy.jpg",
+   "place": "Branford College",
+   "tags": [
+    "pink whale",
+    "red cherries",
+    "ivy leaves",
+    "ground",
+    "branford - user placed per bells hint, not certain"
+   ]
+  },
+  {
+   "file": "sunny_silliman_swing.jpg",
+   "place": "Silliman College",
+   "tags": [
+    "yellow whale",
+    "brown cap",
+    "wooden rope swing",
+    "red brick building",
+    "adirondack chairs",
+    "silliman swing - user placed, not certain"
+   ]
+  },
+  {
+   "file": "josephine_rosenkranz_inside.jpg",
+   "place": "Rosenkranz Hall",
+   "tags": [
+    "gray blue whale",
+    "cream scarf",
+    "wooden table",
+    "tall windows",
+    "pink chairs outside",
+    "rosenkranz inside - user placed, not certain"
+   ]
+  },
+  {
+   "file": "winkles_beinecke_tower.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "dark green whale",
+    "yarn scrap top",
+    "black table",
+    "glass book tower",
+    "marble grid wall",
+    "inside beinecke - glass book tower confirms"
+   ]
+  },
+  {
+   "file": "sprinkles_sterling_music_library.jpg",
+   "place": "Sterling Memorial Library",
+   "tags": [
+    "multicolored confetti whale",
+    "wooden ledge",
+    "grid windows",
+    "wood paneling",
+    "metal railing",
+    "sterling music library 2nd floor - user placed, not certain"
+   ]
+  },
+  {
+   "file": "lola_iss_bench.jpg",
+   "place": "Yale International Security Studies",
+   "tags": [
+    "lavender whale",
+    "wooden bench",
+    "hedges",
+    "garden path",
+    "harkness tower in distance",
+    "iss - user placed"
+   ]
+  },
+  {
+   "file": "lucy_pwg_walk.jpg",
+   "place": "Payne Whitney Gymnasium",
+   "tags": [
+    "blue white whale",
+    "night",
+    "harkness tower in background",
+    "trees",
+    "street",
+    "outside pwg, walk between stiles and morse - user placed, not certain",
+    "nov 2024 lucy - not the feb 2026 lc lucy"
+   ]
+  },
+  {
+   "file": "caspar_grove_cemetery_bench.jpg",
+   "place": "Grove Street Cemetery",
+   "tags": [
+    "white ghost whale",
+    "wooden bench",
+    "iron armrests",
+    "fallen leaves",
+    "gravestones behind",
+    "cemetery - user guessed, not certain"
+   ]
+  },
+  {
+   "file": "tango_gheav_plant.jpg",
+   "place": "Good Nature Market",
+   "tags": [
+    "multicolored confetti whale",
+    "blue plant pot",
+    "fruit",
+    "apples bananas oranges",
+    "store shelves",
+    "gheav - user placed, not certain"
+   ]
+  },
+  {
+   "file": "tina_yale_bookstore_mythology.jpg",
+   "place": "Yale Bookstore",
+   "tags": [
+    "small white whale",
+    "mythology section",
+    "bookshelf",
+    "korean myths book",
+    "yale bookstore - user placed, not certain",
+    "oct 2024 tina - not the dec 2025 wlh tina"
+   ]
+  },
+  {
+   "file": "francine_bass_shelf.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "large blue white fluffy whale",
+    "black metal bookshelf",
+    "old books",
+    "library label",
+    "bass - user placed, comments confirm"
+   ]
+  },
+  {
+   "file": "jack_rosenkranz_pink_table.jpg",
+   "place": "Rosenkranz Hall",
+   "tags": [
+    "orange jack-o-lantern whale",
+    "pink perforated table",
+    "modern building",
+    "walkway",
+    "rosenkranz - user placed, pink table matches"
+   ]
+  },
+  {
+   "file": "wobble_woolsey_steps.jpg",
+   "place": "Woolsey Hall",
+   "tags": [
+    "blue white whale",
+    "stone ledge",
+    "street",
+    "trees",
+    "bike",
+    "stone building across street",
+    "woolsey steps facing glc silliman - user guessed, not certain"
+   ]
+  },
+  {
+   "file": "gene_cross_campus_table.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "blue gray whale",
+    "red perforated table",
+    "grassy quad",
+    "path",
+    "trees",
+    "cross campus - user guessed, not certain"
+   ]
+  },
+  {
+   "file": "fiona_elm_counter.jpg",
+   "place": "The Elm",
+   "tags": [
+    "small purple whale",
+    "gray green bow",
+    "long table",
+    "dining hall",
+    "warm lights",
+    "the elm - user placed, not certain"
+   ]
+  },
+  {
+   "file": "mira_beinecke_plaza.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "pink watermelon whale",
+    "green rind",
+    "stone ledge",
+    "large stone cylinders",
+    "beinecke plaza - user placed, large cylinders",
+    "oct 2024 mira - not the apr 2025 steep mira"
+   ]
+  },
+  {
+   "file": "timmy_bass_upper_level.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "hamburger whale",
+    "stone ledge",
+    "brick columns",
+    "wood paneling",
+    "students studying",
+    "bass upper level - user placed, not certain",
+    "oct 2024 timmy - not the sep 2024 timmy"
+   ]
+  },
+  {
+   "file": "galen_davenport_tower.jpg",
+   "place": "Davenport College",
+   "tags": [
+    "blue whale",
+    "stone ledge",
+    "red brick tower",
+    "white cupola",
+    "clock",
+    "davenport - user placed, tower matches whoker photo"
+   ]
+  },
+  {
+   "file": "lilo_hq_entrance.jpg",
+   "place": "Humanities Quadrangle",
+   "tags": [
+    "purple whale",
+    "stone ledge",
+    "ornate stone arches",
+    "orange doors",
+    "ornamental grasses",
+    "hq main entrance - user placed, not certain"
+   ]
+  },
+  {
+   "file": "fern_steep_canopy.jpg",
+   "place": "Steep Cafe",
+   "tags": [
+    "green whale",
+    "modern glass building",
+    "brown grid canopy",
+    "students inside",
+    "steep - user placed, not certain",
+    "oct 2024 fern - not the sep 2026 fern"
+   ]
+  },
+  {
+   "file": "cleo_beinecke_wall.jpg",
+   "place": "Beinecke Rare Book & Manuscript Library",
+   "tags": [
+    "rusty orange whale",
+    "stone wall",
+    "marble grid facade",
+    "beinecke - user placed, marble grid facade"
+   ]
+  },
+  {
+   "file": "gus_cross_campus_stairs.jpg",
+   "place": "Cross Campus",
+   "tags": [
+    "orange pumpkin whale",
+    "stone ledge",
+    "stone gothic building",
+    "sterling in background",
+    "cross campus above bass stairwells - user placed, not certain"
+   ]
+  },
+  {
+   "file": "marley_pwg_pool.jpg",
+   "place": "Payne Whitney Gymnasium",
+   "tags": [
+    "dark brown whale",
+    "swimming pool",
+    "lanes",
+    "spectator seating",
+    "pwg pool viewing - user placed, not certain"
+   ]
+  },
+  {
+   "file": "timmy_starr_reading_room.jpg",
+   "place": "Starr Reading Room",
+   "tags": [
+    "dark blue whale",
+    "wooden desk",
+    "arched windows",
+    "chandeliers",
+    "bookshelves",
+    "starr - user placed, could be elsewhere in sterling, not certain",
+    "sep 2024 timmy - not the oct 2024 bass timmy"
+   ]
+  },
+  {
+   "file": "eden_tsai_city.jpg",
+   "place": "Tsai CITY",
+   "tags": [
+    "light blue whale",
+    "wooden table",
+    "mustard yellow lounge chair",
+    "window",
+    "stone building outside",
+    "tsai city - user placed, becton visible behind"
+   ]
+  },
+  {
+   "file": "penelope_branford_courtyard.jpg",
+   "place": "Branford College",
+   "tags": [
+    "blue white whale",
+    "round wooden table",
+    "courtyard",
+    "trees",
+    "grass",
+    "harkness tower",
+    "branford - user placed, harkness tower behind"
+   ]
+  },
+  {
+   "file": "luca_commons_hall.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "light blue gray whale",
+    "wooden ledge",
+    "grand dining hall",
+    "golden arch",
+    "long tables",
+    "commons - user placed"
+   ]
+  },
+  {
+   "file": "ruby_ingalls_grass.jpg",
+   "place": "Ingalls Rink",
+   "tags": [
+    "teal blue whale",
+    "grass",
+    "ingalls rink curved roof",
+    "spire",
+    "ingalls - user placed, rink in back"
+   ]
+  },
+  {
+   "file": "lucy_lc_wood_corner.jpg",
+   "place": "Linsly-Chittenden Hall",
+   "tags": [
+    "pink whale",
+    "wood corner",
+    "wood paneling",
+    "feb 2026 lucy - not the nov 2024 pwg lucy"
+   ]
+  },
+  {
+   "file": "rosie_malone_windowsill.jpg",
+   "place": "Malone Engineering Center",
+   "tags": [
+    "pink whale",
+    "pink bow",
+    "black windowsill",
+    "stair railing"
+   ]
+  },
+  {
+   "file": "cedar_pierson_herald.jpg",
+   "place": "Pierson College",
+   "tags": [
+    "whale hidden behind yale herald",
+    "dark wood surface",
+    "weak - whale barely visible"
+   ]
+  },
+  {
+   "file": "dolly_bass_puzzle.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "black orca whale",
+    "jigsaw puzzle",
+    "puzzle sign",
+    "red brick wall",
+    "bass - user placed, red interior brick, not certain"
+   ]
+  },
+  {
+   "file": "bass_brick_columns.jpg",
+   "place": "Bass Library",
+   "tags": [
+    "brick columns",
+    "scanner station",
+    "wood cabinetry",
+    "octagonal study desks",
+    "bass reading room"
+   ]
+  },
+  {
+   "file": "sparklina_schwarzman_stairs.jpg",
+   "place": "Commons Dining Hall",
+   "tags": [
+    "crummell quote",
+    "read the future by the past quote",
+    "newel post",
+    "iron railing",
+    "staircase",
+    "lattice window"
+   ]
+  }
+ ]
 }
